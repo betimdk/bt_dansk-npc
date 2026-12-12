@@ -1,0 +1,11 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+ html,body{margin:0;background:transparent;overflow:hidden;font-family:Arial,sans-serif}
+ #sub,#heard{position:fixed;left:50%;transform:translateX(-50%);max-width:70%;text-align:center;color:#fff;
+  text-shadow:0 0 4px #000,0 0 4px #000;font-size:22px;display:none;padding:6px 14px;background:rgba(0,0,0,.45);border-radius:8px}
+ #sub{bottom:90px} #heard{bottom:50px;font-size:16px;color:#cfe}
+ #mic{position:fixed;right:20px;bottom:20px;width:14px;height:14px;border-radius:50%;background:#555;display:none}
+ #mic.on{background:#e33;display:block}
+</style></head><body>
+<div id="sub"></div><div id="heard"></div><div id="mic"></div>
+<script src="script.js"></script></body></html>

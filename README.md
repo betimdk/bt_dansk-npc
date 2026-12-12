@@ -1,2 +1,9 @@
-# bt_dansk-npc
-🇩🇰 **bt_dansk-npc** er et FiveM-script til AI-samtaler med NPC'er via mikrofon og pma-voice.  **Installation:** 1. Hent en API Key: https://aistudio.google.com/apikey 2. Indsæt den på linje 5: `Config.GeminiNogle = 'dinkey'` 3. Start scriptet.  **Frameworks:** ESX, QBCore. VRP kommer snart.
+# DanskNPC+ til FiveM (v2)
+
+Installation
+1. Læg mappen i `resources/`.
+2. server.cfg:
+       setr dansknpc_gemini_key "DIN_GEMINI_NOEGLE"
+       ensure <mappenavn>
+3. Hold "N" nede tæt på en NPC og tal (tasten kan ændres i FiveM-indstillinger).
+4. Kræver OneSync. Tilpas `Config.ErBetjent` til dit framework.

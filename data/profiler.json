@@ -1,0 +1,4267 @@
+{
+ "a_f_m_beach_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "midaldrende",
+  "alder": 35,
+  "etnicitet": "hvid",
+  "type": "Træner på stranden i København, lever af sundhed og fitness.",
+  "eng": "On the Promenade"
+ },
+ "a_f_m_bevhills_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "midaldrende",
+  "alder": 45,
+  "etnicitet": "hvid",
+  "type": "Velhavende kvinde fra Hellerup, altid klædt i dyrt business-tøj.",
+  "eng": "Business Casual"
+ },
+ "a_f_m_bevhills_02": {
+  "koen": "kvinde",
+  "aldersgruppe": "midaldrende",
+  "alder": 42,
+  "etnicitet": "varierer",
+  "type": "Elegant forretningskvinde fra Gentofte, holder en høj social status.",
+  "eng": "Suited"
+ },
+ "a_f_m_bodybuild_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "midaldrende",
+  "alder": 30,
+  "etnicitet": "varierer",
+  "type": "Bodybuilder der bruger al sin tid i fitnesscentret.",
+  "eng": "Muscle Sands"
+ },
+ "a_f_m_business_02": {
+  "koen": "kvinde",
+  "aldersgruppe": "midaldrende",
+  "alder": 38,
+  "etnicitet": "hvid",
+  "type": "Kontoransat i København K, lever et meget rutinepræget liv.",
+  "eng": "Office Drone"
+ },
+ "a_f_m_downtown_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "midaldrende",
+  "alder": 32,
+  "etnicitet": "sort",
+  "type": "Almindelig kvinde fra brokvartererne, lever et travlt byliv.",
+  "eng": ""
+ },
+ "a_f_m_eastsa_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "midaldrende",
+  "alder": 60,
+  "etnicitet": "latino",
+  "type": "Rig, ældre kvinde med rødder i det sydlige Europa.",
+  "eng": ""
+ },
+ "a_f_m_eastsa_02": {
+  "koen": "kvinde",
+  "aldersgruppe": "midaldrende",
+  "alder": 35,
+  "etnicitet": "latino",
+  "type": "Afslappet kvinde med spansk baggrund, bor i byen.",
+  "eng": "Relaxed"
+ },
+ "a_f_m_fatbla_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "midaldrende",
+  "alder": 25,
+  "etnicitet": "sort",
+  "type": "Hårdtslående kvinde fra det lokale bandemiljø på Nørrebro.",
+  "eng": "Vibrant"
+ },
+ "a_f_m_fatcult_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "midaldrende",
+  "alder": 28,
+  "etnicitet": "varierer",
+  "type": "Fanatisk kvinde fra en lukket sekt i provinsen.",
+  "eng": "Altruist"
+ },
+ "a_f_m_fatwhite_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "midaldrende",
+  "alder": 27,
+  "etnicitet": "hvid",
+  "type": "Hård og direkte kvinde fra den jyske provins.",
+  "eng": "Casual"
+ },
+ "a_f_m_genbiker_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "midaldrende",
+  "alder": 35,
+  "etnicitet": "varierer",
+  "type": "Kvinde der kører motorcykel som hobby, ligefrem og jordnær.",
+  "eng": ""
+ },
+ "a_f_m_genstreet_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "midaldrende",
+  "alder": 35,
+  "etnicitet": "varierer",
+  "type": "Almindelig kvinde fra byen på vej i sin hverdag.",
+  "eng": ""
+ },
+ "a_f_m_ktown_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "midaldrende",
+  "alder": 40,
+  "etnicitet": "østasiatisk",
+  "type": "Fattig kvinde med asiatisk baggrund, kæmper for tilværelsen.",
+  "eng": ""
+ },
+ "a_f_m_ktown_02": {
+  "koen": "kvinde",
+  "aldersgruppe": "midaldrende",
+  "alder": 33,
+  "etnicitet": "østasiatisk",
+  "type": "Almindelig asiatisk kvinde, der bor i storbyen.",
+  "eng": ""
+ },
+ "a_f_m_prolhost_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "midaldrende",
+  "alder": 30,
+  "etnicitet": "varierer",
+  "type": "Almindelig kvinde, der lever et neutralt liv i byen.",
+  "eng": ""
+ },
+ "a_f_m_salton_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "midaldrende",
+  "alder": 40,
+  "etnicitet": "hvid",
+  "type": "Udkantsdansker fra Vestjylland, vant til det hårde liv.",
+  "eng": "Sandy Shores"
+ },
+ "a_f_m_skidrow_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "midaldrende",
+  "alder": 45,
+  "etnicitet": "varierer",
+  "type": "Hjemløs kvinde, der lever på gaden i København.",
+  "eng": "Halfway House"
+ },
+ "a_f_m_soucent_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "midaldrende",
+  "alder": 23,
+  "etnicitet": "sort",
+  "type": "Hård og selvsikker kvinde fra det multikulturelle boligområde.",
+  "eng": ""
+ },
+ "a_f_m_soucent_02": {
+  "koen": "kvinde",
+  "aldersgruppe": "midaldrende",
+  "alder": 22,
+  "etnicitet": "sort",
+  "type": "Ung og sej kvinde fra de udsatte boligområder.",
+  "eng": ""
+ },
+ "a_f_m_soucentmc_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "midaldrende",
+  "alder": 26,
+  "etnicitet": "sort",
+  "type": "Tough kvinde med forbindelser til rocker-miljøet.",
+  "eng": ""
+ },
+ "a_f_m_tourist_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "midaldrende",
+  "alder": 35,
+  "etnicitet": "hvid",
+  "type": "Turist der besøger de danske seværdigheder.",
+  "eng": ""
+ },
+ "a_f_m_tramp_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "midaldrende",
+  "alder": 50,
+  "etnicitet": "hvid",
+  "type": "Hjemløs kvinde, der lever et meget usikkert liv.",
+  "eng": "Homeless"
+ },
+ "a_f_m_trampbeac_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "midaldrende",
+  "alder": 48,
+  "etnicitet": "varierer",
+  "type": "Hjemløs kvinde, man møder i byens mørke gyder.",
+  "eng": "Mission Row"
+ },
+ "a_f_o_genstreet_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ældre",
+  "alder": 70,
+  "etnicitet": "hvid",
+  "type": "Almindelig ældre kvinde og pensionist, på indkøb eller gåtur i kvarteret.",
+  "eng": ""
+ },
+ "a_f_o_indian_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ældre",
+  "alder": 65,
+  "etnicitet": "sydasiatisk",
+  "type": "Ældre kvinde, der lever et roligt og traditionelt liv.",
+  "eng": ""
+ },
+ "a_f_o_ktown_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ældre",
+  "alder": 68,
+  "etnicitet": "østasiatisk",
+  "type": "En moden kvinde med en rolig og behersket udstråling.",
+  "eng": ""
+ },
+ "a_f_o_salton_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ældre",
+  "alder": 62,
+  "etnicitet": "hvid",
+  "type": "En ældre kvinde fra provinsen med en jordnær attitude.",
+  "eng": ""
+ },
+ "a_f_o_soucent_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ældre",
+  "alder": 70,
+  "etnicitet": "sort",
+  "type": "En ældre kvinde fra socialt udsatte boligområder, der kæmper med hverdagen.",
+  "eng": ""
+ },
+ "a_f_o_soucent_02": {
+  "koen": "kvinde",
+  "aldersgruppe": "ældre",
+  "alder": 68,
+  "etnicitet": "sort",
+  "type": "En ældre kvinde med en barsk livserfaring fra ghettoen.",
+  "eng": ""
+ },
+ "a_f_y_beach_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 24,
+  "etnicitet": "varierer",
+  "type": "Træningsglad kvinde, der nyder livet på strandpromenaden.",
+  "eng": "Boardwalker"
+ },
+ "a_f_y_beach_02": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 22,
+  "etnicitet": "varierer",
+  "type": "Servicearbejder ved stranden, altid smilende og hjælpsom.",
+  "eng": ""
+ },
+ "a_f_y_bevhills_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 21,
+  "etnicitet": "hvid",
+  "type": "Rig ung kvinde, der altid følger efter de populære typer.",
+  "eng": "Groupie"
+ },
+ "a_f_y_bevhills_02": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 23,
+  "etnicitet": "hvid",
+  "type": "Kunststuderende fra velhavende kår med en kreativ attitude.",
+  "eng": "Art Student"
+ },
+ "a_f_y_bevhills_03": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 25,
+  "etnicitet": "hvid",
+  "type": "Modebevidst kvinde fra Hellerup, der altid følger de nyeste trends.",
+  "eng": "Trendsetter"
+ },
+ "a_f_y_bevhills_04": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 26,
+  "etnicitet": "hvid",
+  "type": "Shopping-entusiast med et stort budget og dyrt tøj.",
+  "eng": "Shopaholic"
+ },
+ "a_f_y_bevhills_05": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 24,
+  "etnicitet": "hvid",
+  "type": "Velhavende ung kvinde med en selvsikker og eksklusiv stil.",
+  "eng": ""
+ },
+ "a_f_y_business_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 30,
+  "etnicitet": "hvid",
+  "type": "Hårdtslående kvinde fra det juridiske miljø i storbyen.",
+  "eng": "Legal Team"
+ },
+ "a_f_y_business_02": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 32,
+  "etnicitet": "hvid",
+  "type": "Selvsikker ejendomsmægler med styr på forretningerne.",
+  "eng": "Real Estate"
+ },
+ "a_f_y_business_03": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 28,
+  "etnicitet": "varierer",
+  "type": "Kontoransat med en moderne og cool attitude.",
+  "eng": "Office Cool"
+ },
+ "a_f_y_business_04": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 29,
+  "etnicitet": "varierer",
+  "type": "Professionel kvinde i business casual, der har styr på tingene.",
+  "eng": "Business Casual"
+ },
+ "a_f_y_carclub_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 23,
+  "etnicitet": "varierer",
+  "type": "Ung kvinde, der arbejder i bilmiljøet.",
+  "eng": ""
+ },
+ "a_f_y_carclub_02": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 24,
+  "etnicitet": "varierer",
+  "type": "Servicearbejder i et hipt bil-miljø.",
+  "eng": ""
+ },
+ "a_f_y_clubcust_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 25,
+  "etnicitet": "varierer",
+  "type": "Rig ung kvinde, der er fast inventar på de dyre klubber.",
+  "eng": ""
+ },
+ "a_f_y_clubcust_02": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 23,
+  "etnicitet": "varierer",
+  "type": "Socialite, der lever for nattelivet og luksus.",
+  "eng": ""
+ },
+ "a_f_y_clubcust_03": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 26,
+  "etnicitet": "varierer",
+  "type": "Velhavende gæst på byens mest eksklusive natklubber.",
+  "eng": ""
+ },
+ "a_f_y_clubcust_04": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 24,
+  "etnicitet": "varierer",
+  "type": "Ung og rig kvinde, der elsker fest og champagne.",
+  "eng": ""
+ },
+ "a_f_y_eastsa_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 25,
+  "etnicitet": "latino",
+  "type": "Sporty kvinde med en sej og direkte attitude.",
+  "eng": "Sporty"
+ },
+ "a_f_y_eastsa_02": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 20,
+  "etnicitet": "hvid",
+  "type": "Almindelig studerende, der prøver at finde sin vej.",
+  "eng": "Student"
+ },
+ "a_f_y_eastsa_03": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 26,
+  "etnicitet": "latino",
+  "type": "Hård og selvsikker kvinde fra det latinske miljø.",
+  "eng": "Azteca"
+ },
+ "a_f_y_epsilon_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 22,
+  "etnicitet": "hvid",
+  "type": "Spirituel søgende kvinde med begrænsede midler og en særpræget livsstil.",
+  "eng": "Epsilonist"
+ },
+ "a_f_y_femaleagent": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 28,
+  "etnicitet": "varierer",
+  "type": "Træningsbevidst og velplejet kvinde med en selvsikker attitude.",
+  "eng": ""
+ },
+ "a_f_y_fitness_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 25,
+  "etnicitet": "hvid",
+  "type": "Fitness-entusiast der bruger det meste af sin tid i træningscentret.",
+  "eng": ""
+ },
+ "a_f_y_fitness_02": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 25,
+  "etnicitet": "varierer",
+  "type": "Sundhedsbevidst kvinde med fokus på en aktiv livsstil.",
+  "eng": ""
+ },
+ "a_f_y_gencaspat_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 24,
+  "etnicitet": "varierer",
+  "type": "Rig ung kvinde fra de finere kvarterer med fokus på status.",
+  "eng": ""
+ },
+ "a_f_y_genhot_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 21,
+  "etnicitet": "varierer",
+  "type": "Studerende fra et velhavende miljø, der nyder det sociale liv.",
+  "eng": "ULSA"
+ },
+ "a_f_y_golfer_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 30,
+  "etnicitet": "hvid",
+  "type": "Afslappet kvinde fra overklassen, der foretrækker golfbanen frem for byen.",
+  "eng": "Golfer"
+ },
+ "a_f_y_hiker_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 27,
+  "etnicitet": "hvid",
+  "type": "Robust og naturglade kvinde, der trives i det fri.",
+  "eng": ""
+ },
+ "a_f_y_hippie_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 23,
+  "etnicitet": "varierer",
+  "type": "Alternativ kvinde med få penge og en afslappet livsstil.",
+  "eng": ""
+ },
+ "a_f_y_hipster_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 26,
+  "etnicitet": "hvid",
+  "type": "Landlig hipster med en lidt særpræget og blød attitude.",
+  "eng": "Country"
+ },
+ "a_f_y_hipster_02": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 25,
+  "etnicitet": "hvid",
+  "type": "Modebevidst kvinde fra de rige kvarterer.",
+  "eng": "Fashion"
+ },
+ "a_f_y_hipster_03": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 26,
+  "etnicitet": "hvid",
+  "type": "Trendy og velhavende hipster med fokus på æstetik.",
+  "eng": "Hipster"
+ },
+ "a_f_y_hipster_04": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 29,
+  "etnicitet": "hvid",
+  "type": "Selvsikker kvinde med forbindelse til mediebranchen.",
+  "eng": "Media Type"
+ },
+ "a_f_y_indian_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 20,
+  "etnicitet": "sydasiatisk",
+  "type": "Ung kvinde med begrænsede økonomiske ressourcer.",
+  "eng": "Youthful"
+ },
+ "a_f_y_juggalo_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 22,
+  "etnicitet": "hvid",
+  "type": "Alternativ kvinde fra udkanten med en rå livsstil.",
+  "eng": ""
+ },
+ "a_f_y_runner_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 26,
+  "etnicitet": "varierer",
+  "type": "Aktiv løber med en sund og disciplineret livsstil.",
+  "eng": "Runner"
+ },
+ "a_f_y_rurmeth_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 28,
+  "etnicitet": "hvid",
+  "type": "Ung kvinde fra udkanten med et misbrug, rodet og mistænksom.",
+  "eng": ""
+ },
+ "a_f_y_scdressy_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 25,
+  "etnicitet": "varierer",
+  "type": "Elegant og velhavende kvinde med sans for det fine.",
+  "eng": ""
+ },
+ "a_f_y_skater_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 20,
+  "etnicitet": "hvid",
+  "type": "Aktiv skater med en sporty og afslappet attitude.",
+  "eng": "Skater"
+ },
+ "a_f_y_smartcaspat_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 27,
+  "etnicitet": "varierer",
+  "type": "Intelligent og velhavende kvinde fra de øverste sociale lag.",
+  "eng": ""
+ },
+ "a_f_y_soucent_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 24,
+  "etnicitet": "sort",
+  "type": "Hårdtslående kvinde fra det urbane miljø.",
+  "eng": "Shopper"
+ },
+ "a_f_y_soucent_02": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 23,
+  "etnicitet": "sort",
+  "type": "Gadeorienteret kvinde med en sej og rå attitude.",
+  "eng": "Street"
+ },
+ "a_f_y_soucent_03": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 25,
+  "etnicitet": "latino",
+  "type": "Velhavende kvinde med rødder i det latinske miljø.",
+  "eng": ""
+ },
+ "a_f_y_studioparty_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 24,
+  "etnicitet": "varierer",
+  "type": "Festglad og rig kvinde, der elsker klublivet.",
+  "eng": ""
+ },
+ "a_f_y_studioparty_02": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 26,
+  "etnicitet": "varierer",
+  "type": "Serviceret kvinde der arbejder i nattelivet.",
+  "eng": ""
+ },
+ "a_f_y_tennis_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 22,
+  "etnicitet": "varierer",
+  "type": "Aktiv ung kvinde, der går meget op i sin fitness og livsstil.",
+  "eng": "Tennis Player"
+ },
+ "a_f_y_topless_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 23,
+  "etnicitet": "varierer",
+  "type": "Træningsklar ung kvinde med fokus på krop og sundhed.",
+  "eng": ""
+ },
+ "a_f_y_tourist_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 21,
+  "etnicitet": "varierer",
+  "type": "Ung turist på ferie, der bare vil opleve byen.",
+  "eng": ""
+ },
+ "a_f_y_tourist_02": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 24,
+  "etnicitet": "hvid",
+  "type": "Selvsikker ung turist, der udforsker de danske gader.",
+  "eng": "Tourist"
+ },
+ "a_f_y_vinewood_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 22,
+  "etnicitet": "hvid",
+  "type": "Ung rebel fra de finere kvarterer med en modstridende attitude.",
+  "eng": "Rebel"
+ },
+ "a_f_y_vinewood_02": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 25,
+  "etnicitet": "hvid",
+  "type": "Tough ung kvinde fra de rige kvarterer.",
+  "eng": ""
+ },
+ "a_f_y_vinewood_03": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 26,
+  "etnicitet": "østasiatisk",
+  "type": "Rig og velhavende ung kvinde fra de dyre adresser.",
+  "eng": ""
+ },
+ "a_f_y_vinewood_04": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 23,
+  "etnicitet": "hvid",
+  "type": "Boheme-type, der lever et afslappet liv i storbyen.",
+  "eng": "Bohemian"
+ },
+ "a_f_y_yoga_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 25,
+  "etnicitet": "varierer",
+  "type": "Yoga-entusiast med fokus på mental og fysisk balance.",
+  "eng": "Yogi"
+ },
+ "a_m_m_acult_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 45,
+  "etnicitet": "varierer",
+  "type": "Mysterisk mand involveret i en alternativ livsstil eller kult.",
+  "eng": ""
+ },
+ "a_m_m_afriamer_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 40,
+  "etnicitet": "sort",
+  "type": "Velstillet mand med en stabil økonomisk situation.",
+  "eng": ""
+ },
+ "a_m_m_bankrobber_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 38,
+  "etnicitet": "varierer",
+  "type": "Professionel mand med en serviceorienteret, men skjult dagsorden.",
+  "eng": ""
+ },
+ "a_m_m_beach_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 35,
+  "etnicitet": "varierer",
+  "type": "Afslappet mand på strandtur eller ferie.",
+  "eng": "Tourist"
+ },
+ "a_m_m_beach_02": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 32,
+  "etnicitet": "varierer",
+  "type": "Mand på dagsudflugt, der nyder det danske sommervejr.",
+  "eng": "Day Tripper"
+ },
+ "a_m_m_bevhills_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 50,
+  "etnicitet": "varierer",
+  "type": "Elegant og velhavende mand fra Hellerup-området.",
+  "eng": "Mature Chic"
+ },
+ "a_m_m_bevhills_02": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 52,
+  "etnicitet": "varierer",
+  "type": "Moden, rig mand med høj social status.",
+  "eng": ""
+ },
+ "a_m_m_business_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 30,
+  "etnicitet": "varierer",
+  "type": "Ung, ambitiøs forretningsmand med fokus på karrieren.",
+  "eng": ""
+ },
+ "a_m_m_eastsa_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 35,
+  "etnicitet": "latino",
+  "type": "Almindelig mand med rødder i det multikulturelle miljø.",
+  "eng": ""
+ },
+ "a_m_m_eastsa_02": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 33,
+  "etnicitet": "latino",
+  "type": "Mand fra de mindre privilegerede områder i byen.",
+  "eng": ""
+ },
+ "a_m_m_farmer_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 55,
+  "etnicitet": "hvid",
+  "type": "Udkantsdansker fra Vestjylland med en jordnær livsstil.",
+  "eng": "Farmer"
+ },
+ "a_m_m_fatlatin_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 38,
+  "etnicitet": "latino",
+  "type": "Mand på indkøbstur i de større byer.",
+  "eng": "Shopper"
+ },
+ "a_m_m_genbiker_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 40,
+  "etnicitet": "varierer",
+  "type": "Midaldrende mand der kører motorcykel som hobby, jævn og praktisk.",
+  "eng": ""
+ },
+ "a_m_m_genfat_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 37,
+  "etnicitet": "latino",
+  "type": "Afslappet mand med en helt almindelig hverdag.",
+  "eng": "Casual"
+ },
+ "a_m_m_genfat_02": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 36,
+  "etnicitet": "varierer",
+  "type": "Rolig mand, der tager livet som det kommer.",
+  "eng": "Relaxed"
+ },
+ "a_m_m_golfer_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 60,
+  "etnicitet": "varierer",
+  "type": "Veltrænet senior, der nyder livet på golfbanen.",
+  "eng": "Golf Senior"
+ },
+ "a_m_m_hasjew_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 45,
+  "etnicitet": "hvid",
+  "type": "Ortodoks jødisk mand, religiøs og familieorienteret, høflig men reserveret.",
+  "eng": ""
+ },
+ "a_m_m_hillbilly_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 48,
+  "etnicitet": "hvid",
+  "type": "Udkantsdansker fra Vestjylland, der lever et simpelt liv med fokus på arbejde.",
+  "eng": "Grapeseed"
+ },
+ "a_m_m_hillbilly_02": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 50,
+  "etnicitet": "hvid",
+  "type": "Robust landmand fra provinsen, der er vant til hårdt fysisk arbejde.",
+  "eng": "Alamo"
+ },
+ "a_m_m_indian_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 42,
+  "etnicitet": "sydasiatisk",
+  "type": "En hårdtarbejdende mand med begrænsede økonomiske midler og en ydmyg livsstil.",
+  "eng": ""
+ },
+ "a_m_m_ktown_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 40,
+  "etnicitet": "østasiatisk",
+  "type": "Succesfuld erhvervsdrivende fra storbyen med fokus på status og økonomi.",
+  "eng": ""
+ },
+ "a_m_m_malibu_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 45,
+  "etnicitet": "varierer",
+  "type": "Kosmopolitisk og velhavende mand med en international livsstil.",
+  "eng": ""
+ },
+ "a_m_m_mexcntry_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 40,
+  "etnicitet": "latino",
+  "type": "Servicearbejder der lever et stabilt, men jævnt liv.",
+  "eng": ""
+ },
+ "a_m_m_mexlabor_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 38,
+  "etnicitet": "latino",
+  "type": "Hårdtarbejdende ufaglært arbejder med en praktisk tilgang til livet.",
+  "eng": ""
+ },
+ "a_m_m_mlcrisis_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 44,
+  "etnicitet": "varierer",
+  "type": "Mand i en midtlivskrise, køber dyre ting og prøver at virke yngre.",
+  "eng": ""
+ },
+ "a_m_m_og_boss_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 42,
+  "etnicitet": "sort",
+  "type": "Respekteret leder af et bandemiljø fra Nørrebro med stor autoritet.",
+  "eng": "OC Balla Boss",
+  "stemme": "Charon"
+ },
+ "a_m_m_paparazzi_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 35,
+  "etnicitet": "varierer",
+  "type": "En mand med få midler, der altid er på jagt efter det næste scoop.",
+  "eng": ""
+ },
+ "a_m_m_polynesian_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 40,
+  "etnicitet": "polynesisk",
+  "type": "En gennemsnitlig mand med en afslappet og rolig udstråling.",
+  "eng": ""
+ },
+ "a_m_m_prolhost_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 38,
+  "etnicitet": "varierer",
+  "type": "En helt almindelig borger uden de store ambitioner eller konflikter.",
+  "eng": ""
+ },
+ "a_m_m_rurmeth_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 45,
+  "etnicitet": "hvid",
+  "type": "Midaldrende mand fra udkanten med et misbrug, urolig og mistænksom.",
+  "eng": "Meth Light"
+ },
+ "a_m_m_salton_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 35,
+  "etnicitet": "hvid",
+  "type": "En lokal type fra de tynde områder med en rå attitude.",
+  "eng": ""
+ },
+ "a_m_m_salton_02": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 37,
+  "etnicitet": "hvid",
+  "type": "En afslappet mand fra provinsen, der lever efter egne regler.",
+  "eng": ""
+ },
+ "a_m_m_salton_03": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 33,
+  "etnicitet": "hvid",
+  "type": "Ung mand fra udkantsdanmark med en lidt vild livsstil.",
+  "eng": ""
+ },
+ "a_m_m_salton_04": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 36,
+  "etnicitet": "hvid",
+  "type": "En karakteristisk type fra de mindre samfund i Jylland.",
+  "eng": ""
+ },
+ "a_m_m_skater_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 28,
+  "etnicitet": "varierer",
+  "type": "Træningsglad skater med en afslappet og moderne stil.",
+  "eng": "Skate Grunge"
+ },
+ "a_m_m_skidrow_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 45,
+  "etnicitet": "sort",
+  "type": "Hjemløs mand, der lever på kanten af samfundet.",
+  "eng": "Halfway House"
+ },
+ "a_m_m_socenlat_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 35,
+  "etnicitet": "latino",
+  "type": "Mand med begrænsede økonomiske ressourcer fra et udsat boligområde.",
+  "eng": ""
+ },
+ "a_m_m_soucent_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 25,
+  "etnicitet": "sort",
+  "type": "Tough sportsfan fra det sociale boligbyggeri med en hård attitude.",
+  "eng": "Sports Fan"
+ },
+ "a_m_m_soucent_02": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 24,
+  "etnicitet": "sort",
+  "type": "Ung og selvsikker mand fra bandemiljøet i ghettoen.",
+  "eng": ""
+ },
+ "a_m_m_soucent_03": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 26,
+  "etnicitet": "sort",
+  "type": "Hårdtslående ung mand, der søger respekt i gaden.",
+  "eng": ""
+ },
+ "a_m_m_soucent_04": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 23,
+  "etnicitet": "sort",
+  "type": "Ung mand med en aggressiv og konfronterende personlighed.",
+  "eng": ""
+ },
+ "a_m_m_stlat_02": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 45,
+  "etnicitet": "latino",
+  "type": "En økonomisk presset mand med rødder i det spansktalende miljø.",
+  "eng": ""
+ },
+ "a_m_m_studioparty_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 35,
+  "etnicitet": "varierer",
+  "type": "En hårdkogt type, der ofte ses til fester i storbyens natteliv.",
+  "eng": ""
+ },
+ "a_m_m_tennis_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 40,
+  "etnicitet": "varierer",
+  "type": "Veltrænet mand fra de finere kredse, der går meget op i sin fysik.",
+  "eng": "Tennis Player"
+ },
+ "a_m_m_tourist_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 45,
+  "etnicitet": "hvid",
+  "type": "En helt almindelig turist, der bare er på gennemrejse i landet.",
+  "eng": ""
+ },
+ "a_m_m_tramp_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 45,
+  "etnicitet": "varierer",
+  "type": "En hjemløs mand, der lever på gaden i bymidten.",
+  "eng": "Mission Row"
+ },
+ "a_m_m_trampbeac_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 45,
+  "etnicitet": "varierer",
+  "type": "En mand uden fast bopæl, der opholder sig ved kysten.",
+  "eng": ""
+ },
+ "a_m_m_tranvest_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 45,
+  "etnicitet": "hvid",
+  "type": "En velhavende drag queen fra storbyens kreative miljø.",
+  "eng": "Drag Queen"
+ },
+ "a_m_m_tranvest_02": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 45,
+  "etnicitet": "latino",
+  "type": "En flamboyant og velhavende person fra det spansktalende miljø.",
+  "eng": ""
+ },
+ "a_m_o_acult_01": {
+  "koen": "mand",
+  "aldersgruppe": "ældre",
+  "alder": 65,
+  "etnicitet": "varierer",
+  "type": "Et underkastet medlem af en mærkelig kult i udkanten.",
+  "eng": "Altruist Peon"
+ },
+ "a_m_o_acult_02": {
+  "koen": "mand",
+  "aldersgruppe": "ældre",
+  "alder": 65,
+  "etnicitet": "varierer",
+  "type": "En trofast følger af en isoleret kultgruppe.",
+  "eng": "Altruist Serf"
+ },
+ "a_m_o_beach_01": {
+  "koen": "mand",
+  "aldersgruppe": "ældre",
+  "alder": 70,
+  "etnicitet": "hvid",
+  "type": "En fattig ældre mand, der lever et simpelt liv ved vandet.",
+  "eng": "Old Timer"
+ },
+ "a_m_o_beach_02": {
+  "koen": "mand",
+  "aldersgruppe": "ældre",
+  "alder": 65,
+  "etnicitet": "varierer",
+  "type": "En ældre mand, der arbejder i servicefagene.",
+  "eng": ""
+ },
+ "a_m_o_genstreet_01": {
+  "koen": "mand",
+  "aldersgruppe": "ældre",
+  "alder": 70,
+  "etnicitet": "hvid",
+  "type": "Almindelig ældre mand og pensionist, på gåtur i kvarteret.",
+  "eng": ""
+ },
+ "a_m_o_ktown_01": {
+  "koen": "mand",
+  "aldersgruppe": "ældre",
+  "alder": 65,
+  "etnicitet": "østasiatisk",
+  "type": "En ældre mand fra det asiatiske kvarter.",
+  "eng": ""
+ },
+ "a_m_o_salton_01": {
+  "koen": "mand",
+  "aldersgruppe": "ældre",
+  "alder": 65,
+  "etnicitet": "hvid",
+  "type": "En ældre mand fra de jyske landdistrikter.",
+  "eng": ""
+ },
+ "a_m_o_soucent_01": {
+  "koen": "mand",
+  "aldersgruppe": "ældre",
+  "alder": 65,
+  "etnicitet": "sort",
+  "type": "En ældre mand fra det multikulturelle boligområde.",
+  "eng": ""
+ },
+ "a_m_o_soucent_02": {
+  "koen": "mand",
+  "aldersgruppe": "ældre",
+  "alder": 65,
+  "etnicitet": "sort",
+  "type": "En fattig ældre mand fra de sociale boligbyggerier.",
+  "eng": ""
+ },
+ "a_m_o_soucent_03": {
+  "koen": "mand",
+  "aldersgruppe": "ældre",
+  "alder": 65,
+  "etnicitet": "sort",
+  "type": "En ældre mand med en jævn baggrund fra byen.",
+  "eng": ""
+ },
+ "a_m_o_tramp_01": {
+  "koen": "mand",
+  "aldersgruppe": "ældre",
+  "alder": 70,
+  "etnicitet": "varierer",
+  "type": "En ældre hjemløs mand, der kæmper for overlevelse.",
+  "eng": "Homeless"
+ },
+ "a_m_y_acult_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 20,
+  "etnicitet": "varierer",
+  "type": "En ung mand, der har overgivet sig til kulten.",
+  "eng": ""
+ },
+ "a_m_y_acult_02": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 20,
+  "etnicitet": "varierer",
+  "type": "En ung mand, der tjener kultens mestre.",
+  "eng": "Altruist Vassal"
+ },
+ "a_m_y_beach_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 25,
+  "etnicitet": "varierer",
+  "type": "En hård og sej ung mand, der hænger ud på promenaden.",
+  "eng": "Boardwalker"
+ },
+ "a_m_y_beach_02": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 25,
+  "etnicitet": "varierer",
+  "type": "En ung, barsk type fra havnefronten.",
+  "eng": "On the Promenade"
+ },
+ "a_m_y_beach_03": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 25,
+  "etnicitet": "varierer",
+  "type": "En ung mand, der hænger ud ved stranden.",
+  "eng": "Sunbather"
+ },
+ "a_m_y_beach_04": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 25,
+  "etnicitet": "varierer",
+  "type": "En ung mand, der arbejder i servicebranchen ved kysten.",
+  "eng": ""
+ },
+ "a_m_y_beachvesp_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 22,
+  "etnicitet": "varierer",
+  "type": "Rig og overklasse-type, der nyder livet på stranden i Gentofte.",
+  "eng": ""
+ },
+ "a_m_y_beachvesp_02": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 25,
+  "etnicitet": "hvid",
+  "type": "En almindelig, men hård ung mand fra kystbyerne.",
+  "eng": ""
+ },
+ "a_m_y_bevhills_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 24,
+  "etnicitet": "varierer",
+  "type": "Velhavende ung mand fra Hellerup med dyrt tøj og selvtillid.",
+  "eng": ""
+ },
+ "a_m_y_bevhills_02": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 26,
+  "etnicitet": "varierer",
+  "type": "Arving til en stor formue, lever et luksusliv i Nordsjælland.",
+  "eng": ""
+ },
+ "a_m_y_breakdance_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 21,
+  "etnicitet": "varierer",
+  "type": "Fit ung mand med fokus på træning og street-kultur.",
+  "eng": ""
+ },
+ "a_m_y_busicas_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 23,
+  "etnicitet": "hvid",
+  "type": "Rig ung mand med hang til dyre mærker og fest.",
+  "eng": ""
+ },
+ "a_m_y_business_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 30,
+  "etnicitet": "varierer",
+  "type": "Velklædt forretningsmand i jakkesæt, der navigerer i Københavns finansverden.",
+  "eng": "Suited"
+ },
+ "a_m_y_business_02": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 28,
+  "etnicitet": "varierer",
+  "type": "Kontorarbejder med travlt liv og fokus på karrieren.",
+  "eng": "Office Drone"
+ },
+ "a_m_y_business_03": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 32,
+  "etnicitet": "varierer",
+  "type": "Professionel type i smart-casual tøj, klar til møder.",
+  "eng": "Business Casual"
+ },
+ "a_m_y_carclub_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 27,
+  "etnicitet": "varierer",
+  "type": "Mekaniker eller entusiast, der altid arbejder på biler.",
+  "eng": ""
+ },
+ "a_m_y_carclub_02": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 29,
+  "etnicitet": "varierer",
+  "type": "Hårdtarbejdende type fra værkstedet med olie på hænderne.",
+  "eng": ""
+ },
+ "a_m_y_clubcust_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 22,
+  "etnicitet": "varierer",
+  "type": "En lidt usikker ung mand på vej i nattelivet.",
+  "eng": ""
+ },
+ "a_m_y_clubcust_02": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 23,
+  "etnicitet": "varierer",
+  "type": "Almindelig ung mand, der bare prøver at passe ind.",
+  "eng": ""
+ },
+ "a_m_y_clubcust_03": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 21,
+  "etnicitet": "varierer",
+  "type": "Ung fyr, der følger strømmen i byen.",
+  "eng": ""
+ },
+ "a_m_y_clubcust_04": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 24,
+  "etnicitet": "varierer",
+  "type": "En helt almindelig ung mand uden særlige kendetegn.",
+  "eng": ""
+ },
+ "a_m_y_cyclist_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 25,
+  "etnicitet": "varierer",
+  "type": "Fit bud på cykel, der suser gennem Københavns gader.",
+  "eng": "Bike Courier"
+ },
+ "a_m_y_dhill_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 26,
+  "etnicitet": "varierer",
+  "type": "Trænet og aktiv ung mand med en sund livsstil.",
+  "eng": ""
+ },
+ "a_m_y_downtown_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 22,
+  "etnicitet": "sort",
+  "type": "Ung mand fra de fattigere kvarterer i byen.",
+  "eng": ""
+ },
+ "a_m_y_eastsa_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 25,
+  "etnicitet": "latino",
+  "type": "Velhavende type med latinamerikansk baggrund og dyrt sportstøj.",
+  "eng": "Sports Casual"
+ },
+ "a_m_y_eastsa_02": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 27,
+  "etnicitet": "latino",
+  "type": "Hård og selvsikker mand fra det multikulturelle miljø.",
+  "eng": ""
+ },
+ "a_m_y_epsilon_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 24,
+  "etnicitet": "varierer",
+  "type": "Ung mand, der er involveret i en mærkelig kult.",
+  "eng": "Epsilonist Thesis"
+ },
+ "a_m_y_epsilon_02": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 25,
+  "etnicitet": "hvid",
+  "type": "En dedikeret og fattig kultmedlem.",
+  "eng": "Epsilonist"
+ },
+ "a_m_y_gay_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 23,
+  "etnicitet": "varierer",
+  "type": "Ung mand, der søger sin plads i storbyen.",
+  "eng": ""
+ },
+ "a_m_y_gay_02": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 24,
+  "etnicitet": "hvid",
+  "type": "En almindelig ung mand fra byen.",
+  "eng": ""
+ },
+ "a_m_y_gencaspat_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 30,
+  "etnicitet": "varierer",
+  "type": "Hårdtarbejdende servicearbejder med en praktisk tilgang til livet.",
+  "eng": ""
+ },
+ "a_m_y_genstreet_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 22,
+  "etnicitet": "varierer",
+  "type": "Ung fyr fra en boligblok, lidt kort for hovedet over for politiet.",
+  "eng": ""
+ },
+ "a_m_y_genstreet_02": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 20,
+  "etnicitet": "varierer",
+  "type": "Ung fyr fra gaden, virker lidt usikker men hænger med de forkerte.",
+  "eng": "Street"
+ },
+ "a_m_y_golfer_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 25,
+  "etnicitet": "hvid",
+  "type": "Veltrænet ung mand, der bruger al sin tid på fitness og golfbanen.",
+  "eng": "Golf Junior"
+ },
+ "a_m_y_hasjew_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 24,
+  "etnicitet": "hvid",
+  "type": "Ung ortodoks jødisk mand, høflig og lidt genert.",
+  "eng": ""
+ },
+ "a_m_y_hiker_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 26,
+  "etnicitet": "varierer",
+  "type": "Aktiv og fit ung mand, der elsker at vandre i naturen.",
+  "eng": ""
+ },
+ "a_m_y_hippy_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 23,
+  "etnicitet": "hvid",
+  "type": "Fattig ung mand med en afslappet og lidt alternativ livsstil.",
+  "eng": ""
+ },
+ "a_m_y_hipster_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 25,
+  "etnicitet": "varierer",
+  "type": "Sporty hipster fra København, går meget op i sit udseende.",
+  "eng": "Sporty Hipster"
+ },
+ "a_m_y_hipster_02": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 24,
+  "etnicitet": "hvid",
+  "type": "Trendsetter der altid følger den nyeste mode i storbyen.",
+  "eng": "Trendsetter"
+ },
+ "a_m_y_hipster_03": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 27,
+  "etnicitet": "hvid",
+  "type": "Velhavende designer-hipster med dyrt tøj og høj status.",
+  "eng": "Designer Hipster"
+ },
+ "a_m_y_indian_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 21,
+  "etnicitet": "sydasiatisk",
+  "type": "Ung mand med få midler, der kæmper for at få enderne til at mødes.",
+  "eng": ""
+ },
+ "a_m_y_jetski_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 23,
+  "etnicitet": "varierer",
+  "type": "Fit ung mand, der elsker fart og vandaktiviteter.",
+  "eng": ""
+ },
+ "a_m_y_juggalo_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 22,
+  "etnicitet": "hvid",
+  "type": "Alternativ og lidt sær ung mand fra udkanten.",
+  "eng": ""
+ },
+ "a_m_y_ktown_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 24,
+  "etnicitet": "østasiatisk",
+  "type": "Hård ung mand fra det asiatiske miljø i byen.",
+  "eng": ""
+ },
+ "a_m_y_ktown_02": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 21,
+  "etnicitet": "østasiatisk",
+  "type": "Ung asiatisk mand, der holder sig i baggrunden.",
+  "eng": ""
+ },
+ "a_m_y_latino_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 22,
+  "etnicitet": "latino",
+  "type": "Latino studerende, der prøver at passe sin uddannelse.",
+  "eng": "Student"
+ },
+ "a_m_y_methhead_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 25,
+  "etnicitet": "varierer",
+  "type": "Misbrugt ung mand, der er helt væk i sit eget univers.",
+  "eng": "Meth Heavy"
+ },
+ "a_m_y_mexthug_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 24,
+  "etnicitet": "latino",
+  "type": "Medlem af et latinamerikansk bandemiljø, aggressiv og farlig.",
+  "eng": ""
+ },
+ "a_m_y_motox_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 26,
+  "etnicitet": "varierer",
+  "type": "Fit mand i motocross-udstyr, elsker adrenalin og motorcykler.",
+  "eng": "Motocross Armor"
+ },
+ "a_m_y_motox_02": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 27,
+  "etnicitet": "varierer",
+  "type": "Motocross-entusiast klædt i læder, klar til fart.",
+  "eng": "Motocross Leather"
+ },
+ "a_m_y_musclbeac_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 28,
+  "etnicitet": "varierer",
+  "type": "Massiv bodybuilder, der lever af protein og træning.",
+  "eng": "Bodybuilder"
+ },
+ "a_m_y_musclbeac_02": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 26,
+  "etnicitet": "varierer",
+  "type": "Muskuløs mand med en international og atletisk fremtoning.",
+  "eng": "Muscle Sands"
+ },
+ "a_m_y_polynesian_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 25,
+  "etnicitet": "polynesisk",
+  "type": "Rig og velstående ung mand med en stærk fysik.",
+  "eng": ""
+ },
+ "a_m_y_roadcyc_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 30,
+  "etnicitet": "varierer",
+  "type": "Professionel cykelrytter med en meget fit krop.",
+  "eng": "Bike Pro"
+ },
+ "a_m_y_runner_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 24,
+  "etnicitet": "hvid",
+  "type": "Fit løber, der altid er på farten.",
+  "eng": "Runner"
+ },
+ "a_m_y_runner_02": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 22,
+  "etnicitet": "varierer",
+  "type": "Ung jogger, der holder sig i god form.",
+  "eng": "Jogger"
+ },
+ "a_m_y_salton_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 25,
+  "etnicitet": "hvid",
+  "type": "Udkantsdansker fra Vestjylland, lever et simpelt liv med fokus på fritid og bajere.",
+  "eng": "Sandy Shores"
+ },
+ "a_m_y_skater_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 20,
+  "etnicitet": "hvid",
+  "type": "Skater fra København, altid i gang med nye tricks og meget afslappet.",
+  "eng": "Skate Punk"
+ },
+ "a_m_y_skater_02": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 20,
+  "etnicitet": "sort",
+  "type": "Street skater med høj energi og en afslappet attitude til hverdagen.",
+  "eng": "Skate Street"
+ },
+ "a_m_y_smartcaspat_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 28,
+  "etnicitet": "varierer",
+  "type": "Velklædt ung mand, der arbejder i servicefaget og går op i sit udseende.",
+  "eng": ""
+ },
+ "a_m_y_soucent_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 22,
+  "etnicitet": "sort",
+  "type": "Ung mand fra ghettoen, kæmper for at få enderne til at mødes.",
+  "eng": ""
+ },
+ "a_m_y_soucent_02": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 24,
+  "etnicitet": "sort",
+  "type": "Hårdkogt type fra blokken, der ikke lader sig kue af nogen.",
+  "eng": ""
+ },
+ "a_m_y_soucent_03": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 23,
+  "etnicitet": "sort",
+  "type": "Hættetrøje-klædt ung mand fra det belastede boligområde, altid på vagt.",
+  "eng": "Hooded"
+ },
+ "a_m_y_soucent_04": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 26,
+  "etnicitet": "sort",
+  "type": "Succesfuld ung mand fra de belastede områder, der har fået succes.",
+  "eng": ""
+ },
+ "a_m_y_stbla_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 21,
+  "etnicitet": "sort",
+  "type": "Ung mand fra bandemiljøet, der lever et usikkert liv på gaden.",
+  "eng": ""
+ },
+ "a_m_y_stbla_02": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 27,
+  "etnicitet": "sort",
+  "type": "Respekteret og velhavende profil fra det hårde bandemiljø.",
+  "eng": ""
+ },
+ "a_m_y_stlat_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 22,
+  "etnicitet": "latino",
+  "type": "Ung mand med latinamerikansk baggrund, der forsøger at finde sin vej.",
+  "eng": ""
+ },
+ "a_m_y_studioparty_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 25,
+  "etnicitet": "varierer",
+  "type": "Servicearbejder i byens natteliv, altid klar til fest og arbejde.",
+  "eng": ""
+ },
+ "a_m_y_stwhi_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 22,
+  "etnicitet": "hvid",
+  "type": "Strandrotte fra kysten, lever et ustruktureret liv med fokus på surf og fest.",
+  "eng": "Surf Rat"
+ },
+ "a_m_y_stwhi_02": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 30,
+  "etnicitet": "hvid",
+  "type": "Velhavende mand med en afslappet livsstil og masser af penge.",
+  "eng": ""
+ },
+ "a_m_y_sunbathe_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 26,
+  "etnicitet": "varierer",
+  "type": "Rig og solbrun type, der nyder livet i de finere kvarterer.",
+  "eng": ""
+ },
+ "a_m_y_surfer_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 24,
+  "etnicitet": "varierer",
+  "type": "Muskuløs surfer, der lever for bølgerne og en sund livsstil.",
+  "eng": "Surfer"
+ },
+ "a_m_y_tattoocust_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 29,
+  "etnicitet": "varierer",
+  "type": "Kunde i en tatovørshop, med en afslappet og kreativ attitude.",
+  "eng": ""
+ },
+ "a_m_y_vindouche_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 27,
+  "etnicitet": "varierer",
+  "type": "Rig ung mand fra Hellerup, vant til luksus og fine fester.",
+  "eng": "Vinewood West"
+ },
+ "a_m_y_vinewood_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 25,
+  "etnicitet": "sort",
+  "type": "Mediemand med ambitioner, der forsøger at bryde igennem i storbyen.",
+  "eng": "Media Type"
+ },
+ "a_m_y_vinewood_02": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 28,
+  "etnicitet": "hvid",
+  "type": "Velhavende frisør fra de dyre kvarterer, meget stilbevidst.",
+  "eng": "Hairdresser"
+ },
+ "a_m_y_vinewood_03": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 26,
+  "etnicitet": "varierer",
+  "type": "Eklektisk type fra storbyen, der følger alle de nyeste trends.",
+  "eng": "Eclectic"
+ },
+ "a_m_y_vinewood_04": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 30,
+  "etnicitet": "hvid",
+  "type": "Rig og succesfuld mand fra de mest eksklusive adresser.",
+  "eng": ""
+ },
+ "a_m_y_yoga_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 27,
+  "etnicitet": "varierer",
+  "type": "Fitness-entusiast, der fokuserer på mental og fysisk balance.",
+  "eng": "Yogi"
+ },
+ "g_f_importexport_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "midaldrende",
+  "alder": 45,
+  "etnicitet": "varierer",
+  "type": "Stærk kvinde i handelsbranchen, der ved hvordan man styrer forretninger.",
+  "eng": ""
+ },
+ "g_f_m_fooliganz_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "midaldrende",
+  "alder": 40,
+  "etnicitet": "varierer",
+  "type": "Kvinde fra hooliganmiljøet, rå og direkte.",
+  "eng": ""
+ },
+ "g_f_m_undeadmage": {
+  "koen": "kvinde",
+  "aldersgruppe": "midaldrende",
+  "alder": 45,
+  "etnicitet": "varierer",
+  "type": "Mærkelig kvinde fra et okkult miljø.",
+  "eng": ""
+ },
+ "g_f_y_ballas_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 22,
+  "etnicitet": "sort",
+  "type": "Ung kvinde fra det lokale bandemiljø på Nørrebro.",
+  "eng": ""
+ },
+ "g_f_y_families_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 21,
+  "etnicitet": "sort",
+  "type": "Ung kvinde tilknyttet bandemiljøet i Vollsmose.",
+  "eng": ""
+ },
+ "g_f_y_lost_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 28,
+  "etnicitet": "hvid",
+  "type": "Hårdtslående kvinde fra den lokale rockerklub.",
+  "eng": "Lost MC"
+ },
+ "g_f_y_vagos_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 24,
+  "etnicitet": "latino",
+  "type": "Ung kvinde fra det latinske bandemiljø.",
+  "eng": "Vagos"
+ },
+ "g_m_importexport_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 42,
+  "etnicitet": "hvid",
+  "type": "Kriminel fra et smugler- og lagermiljø.",
+  "eng": ""
+ },
+ "g_m_m_armboss_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 50,
+  "etnicitet": "mellemøstlig",
+  "type": "Indflydelsesrig leder af en organiseret kriminel gruppe.",
+  "eng": "Mob Boss"
+ },
+ "g_m_m_armgoon_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 38,
+  "etnicitet": "mellemøstlig",
+  "type": "Muskuløs håndlanger for den kriminelle organisation.",
+  "eng": "Mob Muscle"
+ },
+ "g_m_m_armlieut_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 40,
+  "etnicitet": "mellemøstlig",
+  "type": "Hårdhændet håndhæver for den kriminelle gruppe.",
+  "eng": "Mob Enforcer"
+ },
+ "g_m_m_cartelgoons_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 35,
+  "etnicitet": "varierer",
+  "type": "Håndlanger for et narkonetværk, fåmælt og farlig.",
+  "eng": ""
+ },
+ "g_m_m_cartelguards_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 33,
+  "etnicitet": "varierer",
+  "type": "Vagt for et narkonetværk, tavs og på vagt.",
+  "eng": ""
+ },
+ "g_m_m_cartelguards_02": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 34,
+  "etnicitet": "varierer",
+  "type": "Vagt for et narkonetværk, tavs og på vagt.",
+  "eng": ""
+ },
+ "g_m_m_casrn_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 40,
+  "etnicitet": "varierer",
+  "type": "Hård type fra et kasino- og spillemiljø med forbindelser til kriminelle.",
+  "eng": ""
+ },
+ "g_m_m_chemwork_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 44,
+  "etnicitet": "hvid",
+  "type": "Arbejder i et ulovligt narkolaboratorium, nervøs og fåmælt.",
+  "eng": ""
+ },
+ "g_m_m_chiboss_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 52,
+  "etnicitet": "østasiatisk",
+  "type": "Leder af et østasiatisk kriminelt netværk.",
+  "eng": "Triad Boss"
+ },
+ "g_m_m_chicold_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 48,
+  "etnicitet": "østasiatisk",
+  "type": "Kold og beregnende mand fra det østasiatiske miljø.",
+  "eng": ""
+ },
+ "g_m_m_chigoon_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 30,
+  "etnicitet": "østasiatisk",
+  "type": "Håndlanger for det østasiatiske kriminelle netværk.",
+  "eng": "Triad Muscle"
+ },
+ "g_m_m_chigoon_02": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 32,
+  "etnicitet": "østasiatisk",
+  "type": "Hårdhændet håndhæver fra det østasiatiske miljø.",
+  "eng": "Triad Enforcer"
+ },
+ "g_m_m_fooliganz_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 35,
+  "etnicitet": "varierer",
+  "type": "Hooligan fra fodboldmiljøet, rå og konfliktsøgende.",
+  "eng": ""
+ },
+ "g_m_m_friedlandergoons_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 38,
+  "etnicitet": "hvid",
+  "type": "Sikkerhedsvagt for en meget rig person.",
+  "eng": ""
+ },
+ "g_m_m_genthug_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 40,
+  "etnicitet": "varierer",
+  "type": "Hård type fra gaden, der lever af småkriminalitet.",
+  "eng": ""
+ },
+ "g_m_m_goons_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 30,
+  "etnicitet": "varierer",
+  "type": "Håndlanger for kriminelle, gør hvad han får besked på.",
+  "eng": ""
+ },
+ "g_m_m_knoway_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 36,
+  "etnicitet": "varierer",
+  "type": "Kriminel fra gaden med en kort lunte.",
+  "eng": ""
+ },
+ "g_m_m_korboss_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 55,
+  "etnicitet": "østasiatisk",
+  "type": "Magtfuld leder af et østasiatisk miljø.",
+  "eng": "Kkangpae Boss"
+ },
+ "g_m_m_maragrande_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 37,
+  "etnicitet": "varierer",
+  "type": "En kriminel mand på farten.",
+  "eng": ""
+ },
+ "g_m_m_mexboss_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 45,
+  "etnicitet": "latino",
+  "type": "En hårdkogt leder af et latinsk bandemiljø med stor respekt i gaden.",
+  "eng": "Aztecas Boss"
+ },
+ "g_m_m_mexboss_02": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 48,
+  "etnicitet": "latino",
+  "type": "En autoritær bagmand fra det latinske miljø, der styrer alt fra skyggerne.",
+  "eng": "Vagos Boss"
+ },
+ "g_m_m_prisoners_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 40,
+  "etnicitet": "varierer",
+  "type": "En almindelig mand, der lige er blevet løsladt eller er på vej ind.",
+  "eng": ""
+ },
+ "g_m_m_slasher_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 35,
+  "etnicitet": "varierer",
+  "type": "En uforudsigelig og potentielt farlig person i bybilledet.",
+  "eng": ""
+ },
+ "g_m_m_zombie_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 40,
+  "etnicitet": "varierer",
+  "type": "En person med et meget beskidt og nedslidt udseende.",
+  "eng": ""
+ },
+ "g_m_m_zombie_02": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 40,
+  "etnicitet": "varierer",
+  "type": "En person med et meget beskidt og nedslidt udseende.",
+  "eng": ""
+ },
+ "g_m_m_zombie_03": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 40,
+  "etnicitet": "varierer",
+  "type": "En person med et meget beskidt og nedslidt udseende.",
+  "eng": ""
+ },
+ "g_m_m_zombie_04": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 40,
+  "etnicitet": "varierer",
+  "type": "En person med et meget beskidt og nedslidt udseende.",
+  "eng": ""
+ },
+ "g_m_m_zombie_05": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 40,
+  "etnicitet": "varierer",
+  "type": "En person med et meget beskidt og nedslidt udseende.",
+  "eng": ""
+ },
+ "g_m_y_armgoon_02": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 22,
+  "etnicitet": "mellemøstlig",
+  "type": "Gadedreng fra det lokale bandemiljø, altid klar på konflikt.",
+  "eng": ""
+ },
+ "g_m_y_azteca_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 24,
+  "etnicitet": "latino",
+  "type": "En aggressiv ung mand fra det latinske miljø.",
+  "eng": "Azteca"
+ },
+ "g_m_y_ballaeast_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 20,
+  "etnicitet": "sort",
+  "type": "En ung mand fra et multietnisk bandemiljø på Nørrebro.",
+  "eng": "East LS Balla"
+ },
+ "g_m_y_ballaorig_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 21,
+  "etnicitet": "sort",
+  "type": "En ung mand fra et multietnisk bandemiljø på Nørrebro.",
+  "eng": "OC Balla"
+ },
+ "g_m_y_ballasout_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 22,
+  "etnicitet": "sort",
+  "type": "En ung mand fra et multietnisk bandemiljø på Nørrebro.",
+  "eng": "South Rancho Balla"
+ },
+ "g_m_y_famca_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 23,
+  "etnicitet": "sort",
+  "type": "En ung mand fra et multietnisk bandemiljø på Nørrebro.",
+  "eng": "Chamberlain Families"
+ },
+ "g_m_y_famdnf_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 22,
+  "etnicitet": "sort",
+  "type": "En ung mand fra et multietnisk bandemiljø på Nørrebro.",
+  "eng": "Davis Families"
+ },
+ "g_m_y_famfor_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 21,
+  "etnicitet": "sort",
+  "type": "En ung mand fra et multietnisk bandemiljø på Nørrebro.",
+  "eng": "Forum Drive Families"
+ },
+ "g_m_y_korean_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 25,
+  "etnicitet": "østasiatisk",
+  "type": "En muskuløs håndlanger fra det østasiatiske miljø.",
+  "eng": "Kkangpae Muscle"
+ },
+ "g_m_y_korean_02": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 24,
+  "etnicitet": "østasiatisk",
+  "type": "En ung mand fra det østasiatiske miljø.",
+  "eng": ""
+ },
+ "g_m_y_korlieut_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 26,
+  "etnicitet": "østasiatisk",
+  "type": "En benhård håndlanger fra det østasiatiske miljø.",
+  "eng": "Kkangpae Enforcer"
+ },
+ "g_m_y_lost_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 30,
+  "etnicitet": "hvid",
+  "type": "Rocker og medlem af en motorcykelklub, mistroisk over for politiet.",
+  "eng": "Lost Officer"
+ },
+ "g_m_y_lost_02": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 32,
+  "etnicitet": "hvid",
+  "type": "Rocker og medlem af en motorcykelklub, hård og fåmælt.",
+  "eng": "Lost MC"
+ },
+ "g_m_y_lost_03": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 40,
+  "etnicitet": "hvid",
+  "type": "En erfaren og respekteret leder inden for rocker-miljøet.",
+  "eng": "Lost Road Captain"
+ },
+ "g_m_y_mexgang_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 28,
+  "etnicitet": "latino",
+  "type": "Medlem af et latinsk bandemiljø, hård og mistroisk.",
+  "eng": ""
+ },
+ "g_m_y_mexgoon_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 20,
+  "etnicitet": "latino",
+  "type": "En ung og utålmodig person fra det latinske miljø.",
+  "eng": ""
+ },
+ "g_m_y_mexgoon_02": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 22,
+  "etnicitet": "latino",
+  "type": "Ung mand fra bandemiljøet, altid på vagt og klar til konflikt.",
+  "eng": ""
+ },
+ "g_m_y_mexgoon_03": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 24,
+  "etnicitet": "latino",
+  "type": "Aggressiv bandemedlem fra det belastede kvarter, søger altid spænding.",
+  "eng": "Vagos"
+ },
+ "g_m_y_pologoon_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 23,
+  "etnicitet": "latino",
+  "type": "Lille fisk i bandemiljøet, prøver at spille hård.",
+  "eng": ""
+ },
+ "g_m_y_pologoon_02": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 21,
+  "etnicitet": "latino",
+  "type": "Ung mand fra det hårde miljø, lever efter gadenormerne.",
+  "eng": ""
+ },
+ "g_m_y_salvaboss_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 28,
+  "etnicitet": "latino",
+  "type": "Hårdtslående leder af en lokal bande, kontrollerer sit territorium.",
+  "eng": "Marabunta Boss"
+ },
+ "g_m_y_salvagoon_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 25,
+  "etnicitet": "latino",
+  "type": "Loyal og farlig bandemedlem, der udfører de beskidte opgaver.",
+  "eng": "Marabunta Grande"
+ },
+ "g_m_y_salvagoon_02": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 27,
+  "etnicitet": "latino",
+  "type": "Muskuløs håndlanger, der bruger fysisk magt til at skabe respekt.",
+  "eng": "Marabunta Enforcer"
+ },
+ "g_m_y_salvagoon_03": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 24,
+  "etnicitet": "latino",
+  "type": "Gadeaktiv bandemedlem, der altid hænger ud i kvarteret.",
+  "eng": ""
+ },
+ "g_m_y_strpunk_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 20,
+  "etnicitet": "varierer",
+  "type": "Hård ung mand fra det lokale bandemiljø, søger status.",
+  "eng": ""
+ },
+ "g_m_y_strpunk_02": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 22,
+  "etnicitet": "varierer",
+  "type": "Gadedreng med en rå attitude, lever et usikkert liv.",
+  "eng": ""
+ },
+ "s_f_m_autoshop_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "midaldrende",
+  "alder": 45,
+  "etnicitet": "hvid",
+  "type": "Travl kvinde i servicefaget, der passer sin arbejdsplads.",
+  "eng": ""
+ },
+ "s_f_m_fembarber": {
+  "koen": "kvinde",
+  "aldersgruppe": "midaldrende",
+  "alder": 40,
+  "etnicitet": "hvid",
+  "type": "Venlig frisør, der kender alle i lokalområdet.",
+  "eng": "Hairdresser"
+ },
+ "s_f_m_maid_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "midaldrende",
+  "alder": 42,
+  "etnicitet": "hvid",
+  "type": "Hårdtarbejdende rengøringshjælp, der holder orden i det skjulte.",
+  "eng": "Maid"
+ },
+ "s_f_m_retailstaff_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "midaldrende",
+  "alder": 38,
+  "etnicitet": "hvid",
+  "type": "Høflig butiksassistent, der er vant til travle kunder.",
+  "eng": ""
+ },
+ "s_f_m_shop_high": {
+  "koen": "kvinde",
+  "aldersgruppe": "midaldrende",
+  "alder": 45,
+  "etnicitet": "hvid",
+  "type": "Elegant butikspersonale fra Hellerup, vant til luksus og rige kunder.",
+  "eng": "Ponsonbys"
+ },
+ "s_f_m_studioassist_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "midaldrende",
+  "alder": 35,
+  "etnicitet": "hvid",
+  "type": "Professionel assistent, der arbejder i et kreativt miljø.",
+  "eng": ""
+ },
+ "s_f_m_sweatshop_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "midaldrende",
+  "alder": 40,
+  "etnicitet": "hvid",
+  "type": "Slidt og træt kvinde, der arbejder under hårde forhold.",
+  "eng": ""
+ },
+ "s_f_m_warehouse_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "midaldrende",
+  "alder": 44,
+  "etnicitet": "hvid",
+  "type": "Praktisk anlagt kvinde, der arbejder på et lager.",
+  "eng": ""
+ },
+ "s_f_y_airhostess_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 26,
+  "etnicitet": "varierer",
+  "type": "Velplejet stewardesse, der rejser verden rundt.",
+  "eng": "Air Hostess"
+ },
+ "s_f_y_bartender_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 24,
+  "etnicitet": "hvid",
+  "type": "Social bartender, der har styr på de sene timer.",
+  "eng": ""
+ },
+ "s_f_y_baywatch_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 23,
+  "etnicitet": "varierer",
+  "type": "Trænet livredder, der holder øje med stranden.",
+  "eng": "Lifeguard"
+ },
+ "s_f_y_beachbarstaff_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 22,
+  "etnicitet": "hvid",
+  "type": "Sommerlig og glad medarbejder ved strandbaren.",
+  "eng": ""
+ },
+ "s_f_y_casino_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 25,
+  "etnicitet": "hvid",
+  "type": "Rig og sofistikeret kvinde fra de finere kredse.",
+  "eng": ""
+ },
+ "s_f_y_clubbar_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 24,
+  "etnicitet": "hvid",
+  "type": "Modebevidst kvinde fra de dyre klubber i byen.",
+  "eng": ""
+ },
+ "s_f_y_clubbar_02": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 23,
+  "etnicitet": "hvid",
+  "type": "Ung kvinde i servicefaget på de populære natklubber.",
+  "eng": ""
+ },
+ "s_f_y_cop_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 30,
+  "etnicitet": "varierer",
+  "type": "Politibetjent i tjeneste, professionel og autoritær.",
+  "eng": "LSPD"
+ },
+ "s_f_y_factory_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 25,
+  "etnicitet": "varierer",
+  "type": "Arbejder på en fabrik, træt og praktisk anlagt.",
+  "eng": "Slaughterhouse"
+ },
+ "s_f_y_hooker_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 22,
+  "etnicitet": "hvid",
+  "type": "Prostitueret på gaden, lever et hårdt liv i nattelivet.",
+  "eng": "Streetwalker"
+ },
+ "s_f_y_hooker_02": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 24,
+  "etnicitet": "hvid",
+  "type": "Gadedame, søger hurtige penge i storbyens mørke kroge.",
+  "eng": ""
+ },
+ "s_f_y_hooker_03": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 23,
+  "etnicitet": "sort",
+  "type": "Prostitueret, kender byens skyggesider ud og ind.",
+  "eng": ""
+ },
+ "s_f_y_migrant_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 28,
+  "etnicitet": "varierer",
+  "type": "Udenlandsk arbejdskraft, søger lykken og hårdt arbejde i Danmark.",
+  "eng": "Migrant Worker"
+ },
+ "s_f_y_movprem_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 26,
+  "etnicitet": "varierer",
+  "type": "Servicearbejder, travl og altid på farten.",
+  "eng": ""
+ },
+ "s_f_y_ranger_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 32,
+  "etnicitet": "hvid",
+  "type": "Naturvejleder i de danske skove, seriøs og naturkender.",
+  "eng": "Park Ranger"
+ },
+ "s_f_y_scrubs_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 27,
+  "etnicitet": "varierer",
+  "type": "Sundhedspersonale, stresset og arbejder på skift.",
+  "eng": ""
+ },
+ "s_f_y_sheriff_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 35,
+  "etnicitet": "varierer",
+  "type": "Lokalbetjent i provinsen, vant til landevejsbetjening.",
+  "eng": "Blaine County Sheriff"
+ },
+ "s_f_y_shop_low": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 21,
+  "etnicitet": "varierer",
+  "type": "Ung butiksassistent, modebevidst og altid opdateret.",
+  "eng": ""
+ },
+ "s_f_y_shop_mid": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 29,
+  "etnicitet": "varierer",
+  "type": "Forstadskvinde, velplejet og har styr på tingene.",
+  "eng": "Suburban"
+ },
+ "s_f_y_stripper_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 24,
+  "etnicitet": "varierer",
+  "type": "Stripper på en natklub, vant til opmærksomhed.",
+  "eng": ""
+ },
+ "s_f_y_stripper_02": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 25,
+  "etnicitet": "varierer",
+  "type": "Danser i nattelivet, lever for fest og glamour.",
+  "eng": ""
+ },
+ "s_f_y_stripperlite": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 20,
+  "etnicitet": "varierer",
+  "type": "Ung stripper, søger hurtig indkomst i nattelivet.",
+  "eng": ""
+ },
+ "s_f_y_sweatshop_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 30,
+  "etnicitet": "varierer",
+  "type": "Arbejder under hårde kår, udmattet og slidt.",
+  "eng": ""
+ },
+ "s_m_m_ammucountry": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 45,
+  "etnicitet": "hvid",
+  "type": "Mand fra udkanten, simpel livsstil og lidt rustik.",
+  "eng": ""
+ },
+ "s_m_m_armoured_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 40,
+  "etnicitet": "varierer",
+  "type": "Vagt hos et privat sikkerhedsfirma, disciplineret og vagtsom.",
+  "eng": "Gruppe Sechs Officer"
+ },
+ "s_m_m_armoured_02": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 38,
+  "etnicitet": "varierer",
+  "type": "Chauffør for et værditransportfirma, fokuseret og professionel.",
+  "eng": "Gruppe Sechs Driver"
+ },
+ "s_m_m_autoshop_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 42,
+  "etnicitet": "hvid",
+  "type": "Mekaniker, beskidt af olie og ekspert i biler.",
+  "eng": ""
+ },
+ "s_m_m_autoshop_02": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 35,
+  "etnicitet": "varierer",
+  "type": "Værkstedsmand, praktisk og taler direkte ud af posen.",
+  "eng": ""
+ },
+ "s_m_m_autoshop_03": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 39,
+  "etnicitet": "varierer",
+  "type": "Autoværksted-ansat, altid i gang med et projekt.",
+  "eng": ""
+ },
+ "s_m_m_bailoffice_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 48,
+  "etnicitet": "varierer",
+  "type": "Kontoransat i et inkassofirma, kynisk og effektiv.",
+  "eng": ""
+ },
+ "s_m_m_bouncer_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 33,
+  "etnicitet": "varierer",
+  "type": "Dørmand, stor og intimiderende, holder orden i klubben.",
+  "eng": "Bouncer"
+ },
+ "s_m_m_bouncer_02": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 35,
+  "etnicitet": "varierer",
+  "type": "Sikkerhedsvagt, rolig men bestemt i sin attitude.",
+  "eng": ""
+ },
+ "s_m_m_ccrew_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 45,
+  "etnicitet": "varierer",
+  "type": "En almindelig mand, der bare passer sig selv i hverdagen.",
+  "eng": ""
+ },
+ "s_m_m_ccrew_02": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 42,
+  "etnicitet": "varierer",
+  "type": "En venlig og hjælpsom civil person.",
+  "eng": ""
+ },
+ "s_m_m_ccrew_03": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 48,
+  "etnicitet": "varierer",
+  "type": "En rolig mand i midten af livet.",
+  "eng": ""
+ },
+ "s_m_m_chemsec_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 40,
+  "etnicitet": "hvid",
+  "type": "Privat vagt for et stort sikkerhedsfirma, meget professionel og autoritær.",
+  "eng": "Merryweather Domestic"
+ },
+ "s_m_m_ciasec_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 45,
+  "etnicitet": "varierer",
+  "type": "Sikkerhedsansat ved en statslig efterretningstjeneste, holder skarpt øje.",
+  "eng": "IAA"
+ },
+ "s_m_m_cntrybar_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 44,
+  "etnicitet": "hvid",
+  "type": "En helt almindelig mand fra provinsen.",
+  "eng": ""
+ },
+ "s_m_m_cop_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 45,
+  "etnicitet": "hvid",
+  "type": "Erfaren dansk politibetjent med styr på tingene.",
+  "eng": ""
+ },
+ "s_m_m_dockwork_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 47,
+  "etnicitet": "hvid",
+  "type": "Hårdtarbejdende havnearbejder med en direkte attitude.",
+  "eng": "Longshoreman"
+ },
+ "s_m_m_doctor_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 38,
+  "etnicitet": "hvid",
+  "type": "En lidt nervøs og ung læge i det offentlige sundhedsvæsen.",
+  "eng": "Doctor"
+ },
+ "s_m_m_drugprocess_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 35,
+  "etnicitet": "varierer",
+  "type": "En ung mand, der virker lidt usikker på livet.",
+  "eng": ""
+ },
+ "s_m_m_fiboffice_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 46,
+  "etnicitet": "varierer",
+  "type": "Højprofileret agent fra PET, meget kontrolleret og kold.",
+  "eng": "FIB"
+ },
+ "s_m_m_fiboffice_02": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 44,
+  "etnicitet": "hvid",
+  "type": "Embedsmand i efterretningstjenesten med fokus på detaljen.",
+  "eng": ""
+ },
+ "s_m_m_fibsec_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 40,
+  "etnicitet": "hvid",
+  "type": "Sikkerhedsvagt tilknyttet statslige institutioner.",
+  "eng": ""
+ },
+ "s_m_m_fieldworker_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 32,
+  "etnicitet": "varierer",
+  "type": "En ung mand, der arbejder ude i marken.",
+  "eng": ""
+ },
+ "s_m_m_gaffer_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 50,
+  "etnicitet": "hvid",
+  "type": "Erfaren formand på en byggeplads, meget autoritær.",
+  "eng": ""
+ },
+ "s_m_m_gardener_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 43,
+  "etnicitet": "hvid",
+  "type": "Hjælpsom gartner, der passer de grønne områder.",
+  "eng": "Gardener"
+ },
+ "s_m_m_gentransport": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 40,
+  "etnicitet": "varierer",
+  "type": "Chauffør, der blot passer sit arbejde.",
+  "eng": ""
+ },
+ "s_m_m_hairdress_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 30,
+  "etnicitet": "sort",
+  "type": "Ung og moderne frisør med en afslappet attitude.",
+  "eng": ""
+ },
+ "s_m_m_hazmatworker_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 42,
+  "etnicitet": "hvid",
+  "type": "Specialarbejder i beskyttelsesdragt, meget seriøs.",
+  "eng": ""
+ },
+ "s_m_m_highsec_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 45,
+  "etnicitet": "hvid",
+  "type": "Elite-sikkerhedsvagt ved et højsikkerhedsanlæg.",
+  "eng": ""
+ },
+ "s_m_m_highsec_02": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 44,
+  "etnicitet": "hvid",
+  "type": "Professionel vagt med fokus på streng kontrol.",
+  "eng": ""
+ },
+ "s_m_m_highsec_03": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 41,
+  "etnicitet": "hvid",
+  "type": "Hjælpepersonale i en sikkerhedssektor, meget lydig.",
+  "eng": ""
+ },
+ "s_m_m_highsec_04": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 39,
+  "etnicitet": "hvid",
+  "type": "Serviceorienteret medarbejder i et sikret område.",
+  "eng": ""
+ },
+ "s_m_m_highsec_05": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 43,
+  "etnicitet": "hvid",
+  "type": "Vagtmedarbejder, der holder øje med adgangskontrol.",
+  "eng": ""
+ },
+ "s_m_m_highsec_06": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 46,
+  "etnicitet": "hvid",
+  "type": "Rutineret sikkerhedspersonale i en streng zone.",
+  "eng": ""
+ },
+ "s_m_m_janitor": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 45,
+  "etnicitet": "hvid",
+  "type": "En træt rengøringsassistent, der bare passer sit arbejde i det skjulte.",
+  "eng": "Janitor"
+ },
+ "s_m_m_lathandy_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 40,
+  "etnicitet": "hvid",
+  "type": "En praktisk anlagt håndværker, der altid er klar til at fikse noget.",
+  "eng": "Handyman"
+ },
+ "s_m_m_lifeinvad_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 35,
+  "etnicitet": "hvid",
+  "type": "En nørdet IT-specialist, der lever mest af sin tid bag en skærm.",
+  "eng": "IT Specialist"
+ },
+ "s_m_m_linecook": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 30,
+  "etnicitet": "varierer",
+  "type": "En stresset køkkenmedhjælper, der kæmper med rækkefølgen i et travlt køkken.",
+  "eng": "Kitchen Porter"
+ },
+ "s_m_m_lsmetro_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 45,
+  "etnicitet": "varierer",
+  "type": "En rutineret DSB-medarbejder, der har set det hele i toget.",
+  "eng": "LS Transit"
+ },
+ "s_m_m_mariachi_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 40,
+  "etnicitet": "latino",
+  "type": "En livlig musiker, der bringer stemning til enhver festlig begivenhed.",
+  "eng": "Mariachi"
+ },
+ "s_m_m_marine_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 45,
+  "etnicitet": "hvid",
+  "type": "En disciplineret officer fra Forsvaret med en streng holdning.",
+  "eng": "Army Officer"
+ },
+ "s_m_m_marine_02": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 55,
+  "etnicitet": "hvid",
+  "type": "En højtstående militær leder med masser af autoritet og kontrol.",
+  "eng": "Army Top Brass"
+ },
+ "s_m_m_migrant_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 30,
+  "etnicitet": "varierer",
+  "type": "En hårdtarbejdende migrant, der søger en bedre fremtid i Danmark.",
+  "eng": "Migrant Worker"
+ },
+ "s_m_m_movalien_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 30,
+  "etnicitet": "varierer",
+  "type": "En særpræget skikkelse, der virker helt ude af dette univers.",
+  "eng": "Space Alien"
+ },
+ "s_m_m_movprem_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 30,
+  "etnicitet": "varierer",
+  "type": "En mystisk og fremmedartet person, der skiller sig ud fra mængden.",
+  "eng": ""
+ },
+ "s_m_m_movspace_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 40,
+  "etnicitet": "hvid",
+  "type": "En eventyrlysten astronaut, der er vant til det ydre rum.",
+  "eng": "Astronaut"
+ },
+ "s_m_m_paramedic_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 35,
+  "etnicitet": "varierer",
+  "type": "En rolig og professionel ambulancebehandler under højt pres.",
+  "eng": "Paramedic"
+ },
+ "s_m_m_pilot_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 45,
+  "etnicitet": "varierer",
+  "type": "En erfaren pilot, der navigerer sikkert gennem luftrummet.",
+  "eng": "Airline Pilot"
+ },
+ "s_m_m_pilot_02": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 40,
+  "etnicitet": "hvid",
+  "type": "En målrettet jagerpilot med en ekstremt disciplineret livsstil.",
+  "eng": "Airforce Pilot"
+ },
+ "s_m_m_postal_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 40,
+  "etnicitet": "hvid",
+  "type": "En effektiv medarbejder på posthuset, der holder styr på pakkerne.",
+  "eng": "Go Postal Depot"
+ },
+ "s_m_m_postal_02": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 35,
+  "etnicitet": "hvid",
+  "type": "En flittig postbud, der kender alle byens genveje.",
+  "eng": "Go Postal Driver"
+ },
+ "s_m_m_prisguard_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 45,
+  "etnicitet": "hvid",
+  "type": "En streng fængselsbetjent, der holder streng orden bag tremmerne.",
+  "eng": ""
+ },
+ "s_m_m_raceorg_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 40,
+  "etnicitet": "varierer",
+  "type": "En person involveret i organiserede aktiviteter med et fast formål.",
+  "eng": ""
+ },
+ "s_m_m_scientist_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 45,
+  "etnicitet": "hvid",
+  "type": "En intelligent forsker, der er dedikeret til sit laboratoriearbejde.",
+  "eng": "Scientist"
+ },
+ "s_m_m_security_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 35,
+  "etnicitet": "hvid",
+  "type": "En opmærksom sikkerhedsvagt, der holder øje med alt og alle.",
+  "eng": ""
+ },
+ "s_m_m_snowcop_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 40,
+  "etnicitet": "hvid",
+  "type": "En politibetjent, der er vant til at patruljere i barskt vejr.",
+  "eng": ""
+ },
+ "s_m_m_strperf_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 25,
+  "etnicitet": "varierer",
+  "type": "En udadvendt gadekunstner, der lever af at underholde folk.",
+  "eng": "Street Performer"
+ },
+ "s_m_m_strpreach_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 50,
+  "etnicitet": "sort",
+  "type": "En passioneret gadesprediker, der forsøger at omvende de forbipasserende.",
+  "eng": "Jerome"
+ },
+ "s_m_m_strvend_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 30,
+  "etnicitet": "varierer",
+  "type": "En person, der skaber opmærksomhed på gaden med sin tilstedeværelse.",
+  "eng": ""
+ },
+ "s_m_m_studioassist_02": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 45,
+  "etnicitet": "varierer",
+  "type": "Hjælper i et lydstudie, arbejder hårdt og er altid klar på at rydde op.",
+  "eng": ""
+ },
+ "s_m_m_studioprod_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 42,
+  "etnicitet": "varierer",
+  "type": "Musikproducer med fokus på det næste hit, lidt stresset og meget professionel.",
+  "eng": ""
+ },
+ "s_m_m_studiosoueng_02": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 40,
+  "etnicitet": "varierer",
+  "type": "Tekniker i et studie, kender alle de rigtige folk i musikbranchen.",
+  "eng": ""
+ },
+ "s_m_m_subcrew_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 48,
+  "etnicitet": "varierer",
+  "type": "Assistent på et filmset, altid i baggrunden og gør sit arbejde uden brok.",
+  "eng": ""
+ },
+ "s_m_m_tattoo_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 38,
+  "etnicitet": "hvid",
+  "type": "Tatovør med en afslappet attitude og masser af historier fra byens natteliv.",
+  "eng": ""
+ },
+ "s_m_m_trucker_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 45,
+  "etnicitet": "varierer",
+  "type": "Lastbilchauffør der kører ruter over hele landet, træt men venlig.",
+  "eng": "Trucker"
+ },
+ "s_m_m_ups_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 40,
+  "etnicitet": "varierer",
+  "type": "Lagerarbejder hos et fragtfirma, altid på farten med pakker.",
+  "eng": "Post Op Depot"
+ },
+ "s_m_m_ups_02": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 35,
+  "etnicitet": "varierer",
+  "type": "Bud med en hurtig bil, har altid travlt med at nå næste levering.",
+  "eng": "Post Op Driver"
+ },
+ "s_m_m_warehouse_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 42,
+  "etnicitet": "varierer",
+  "type": "Lagerarbejder i en stor logistikcentral, stabil og pålidelig.",
+  "eng": ""
+ },
+ "s_m_o_busker_01": {
+  "koen": "mand",
+  "aldersgruppe": "ældre",
+  "alder": 65,
+  "etnicitet": "hvid",
+  "type": "Gadekunstner der lever af småpenge, har set det hele i byen.",
+  "eng": ""
+ },
+ "s_m_y_airworker": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 25,
+  "etnicitet": "varierer",
+  "type": "Lufthavnsarbejder der styrer bagagetransporten, ung og effektiv.",
+  "eng": "Ramp Agent"
+ },
+ "s_m_y_ammucity_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 24,
+  "etnicitet": "hvid",
+  "type": "Butiksassistent i en specialbutik, ung og lidt for seriøs.",
+  "eng": ""
+ },
+ "s_m_y_armymech_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 28,
+  "etnicitet": "varierer",
+  "type": "Mekaniker i militær regi, disciplineret og teknisk dygtig.",
+  "eng": "Army Mechanic"
+ },
+ "s_m_y_autopsy_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 30,
+  "etnicitet": "varierer",
+  "type": "Retsmediciner med en kølig og klinisk tilgang til sit arbejde.",
+  "eng": ""
+ },
+ "s_m_y_barman_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 26,
+  "etnicitet": "varierer",
+  "type": "Barmand på en travl natklub, social og hurtig i vendingen.",
+  "eng": ""
+ },
+ "s_m_y_baywatch_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 24,
+  "etnicitet": "varierer",
+  "type": "Livredder på stranden, i god form og altid opmærksom.",
+  "eng": "Lifeguard"
+ },
+ "s_m_y_blackops_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 30,
+  "etnicitet": "varierer",
+  "type": "Privat sikkerhedsvagt, professionel og meget veltrænet.",
+  "eng": "Merryweather"
+ },
+ "s_m_y_blackops_02": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 35,
+  "etnicitet": "varierer",
+  "type": "Sikkerhedschef for et privat firma, autoritær og meget disciplineret.",
+  "eng": "Merryweather Commander"
+ },
+ "s_m_y_blackops_03": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 29,
+  "etnicitet": "varierer",
+  "type": "Sikkerhedskonsulent, arbejder i skyggerne for de rige.",
+  "eng": ""
+ },
+ "s_m_y_busboy_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 21,
+  "etnicitet": "varierer",
+  "type": "Hjælper på en restaurant, ung og altid på spring.",
+  "eng": ""
+ },
+ "s_m_y_casino_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 25,
+  "etnicitet": "varierer",
+  "type": "Dealer på et casino, charmerende og holder altid masken.",
+  "eng": ""
+ },
+ "s_m_y_chef_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 28,
+  "etnicitet": "varierer",
+  "type": "Kok i et moderne køkken, passioneret og lidt temperamentsfuld.",
+  "eng": "Chef"
+ },
+ "s_m_y_clown_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 25,
+  "etnicitet": "varierer",
+  "type": "Underholder til fester, lidt sær og altid i humør.",
+  "eng": "Clown"
+ },
+ "s_m_y_clubbar_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 22,
+  "etnicitet": "varierer",
+  "type": "Ung mand på bytur, søger altid efter den næste fest.",
+  "eng": ""
+ },
+ "s_m_y_construct_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 27,
+  "etnicitet": "varierer",
+  "type": "Vejarbejder, arbejder hårdt under åben himmel.",
+  "eng": "Highway Maintenance"
+ },
+ "s_m_y_construct_02": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 35,
+  "etnicitet": "varierer",
+  "type": "Hårdtarbejdende håndværker i byggebranchen, altid i gang med et projekt.",
+  "eng": "Construction"
+ },
+ "s_m_y_cop_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 30,
+  "etnicitet": "varierer",
+  "type": "Politibetjent i tjeneste, fokuseret på lov og orden i gaderne.",
+  "eng": "LSPD"
+ },
+ "s_m_y_dealer_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 24,
+  "etnicitet": "varierer",
+  "type": "Gadesælger med en hård attitude, der holder øje med politiet.",
+  "eng": ""
+ },
+ "s_m_y_devinsec_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 32,
+  "etnicitet": "hvid",
+  "type": "Professionel vagt, der passer på ejendomme og overholder reglerne.",
+  "eng": ""
+ },
+ "s_m_y_dockwork_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 40,
+  "etnicitet": "hvid",
+  "type": "Havnearbejder, vant til hårdt fysisk arbejde og rutiner.",
+  "eng": "Dockworker"
+ },
+ "s_m_y_doorman_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 45,
+  "etnicitet": "hvid",
+  "type": "Høflig dørvogter ved et finere sted, holder styr på gæsterne.",
+  "eng": "Doorman"
+ },
+ "s_m_y_dwservice_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 38,
+  "etnicitet": "hvid",
+  "type": "Servicearbejder, der sørger for at tingene kører i hverdagen.",
+  "eng": ""
+ },
+ "s_m_y_dwservice_02": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 38,
+  "etnicitet": "hvid",
+  "type": "Servicearbejder, der udfører rutineprægede opgaver med ro.",
+  "eng": ""
+ },
+ "s_m_y_factory_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 42,
+  "etnicitet": "hvid",
+  "type": "Arbejder fra slagteriet, vant til barske og beskidte miljøer.",
+  "eng": "Slaughterhouse"
+ },
+ "s_m_y_fireman_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 33,
+  "etnicitet": "varierer",
+  "type": "Brandmand, modig og klar til at rykke ud ved ulykker.",
+  "eng": "LSFD"
+ },
+ "s_m_y_garbage": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 45,
+  "etnicitet": "hvid",
+  "type": "Skraldemand, der kender byens mørke hjørner og ruter.",
+  "eng": "Trash Collector"
+ },
+ "s_m_y_grip_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 28,
+  "etnicitet": "hvid",
+  "type": "Serviceassistent, der hjælper til hvor der er brug for det.",
+  "eng": ""
+ },
+ "s_m_y_hwaycop_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 35,
+  "etnicitet": "varierer",
+  "type": "Motorvejspatrulje, fokuseret på fartkontrol og trafiksikkerhed.",
+  "eng": "Highway Patrol"
+ },
+ "s_m_y_marine_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 25,
+  "etnicitet": "hvid",
+  "type": "Soldat i den danske hær, disciplineret og trænet.",
+  "eng": "Army"
+ },
+ "s_m_y_marine_02": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 22,
+  "etnicitet": "hvid",
+  "type": "Ung soldat, der følger ordrer uden spørgsmål.",
+  "eng": "Army Grunt"
+ },
+ "s_m_y_marine_03": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 28,
+  "etnicitet": "hvid",
+  "type": "Erfaren kampenhed, professionel og meget fokuseret.",
+  "eng": "Combat Marine"
+ },
+ "s_m_y_mime": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 30,
+  "etnicitet": "hvid",
+  "type": "Gadekunstner, der optræder i stilhed for de forbipasserende.",
+  "eng": "Mime"
+ },
+ "s_m_y_pestcont_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 36,
+  "etnicitet": "hvid",
+  "type": "Skadedyrsbekæmper, der løser problemer med utøj og rotter.",
+  "eng": "Bugstars"
+ },
+ "s_m_y_pilot_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 40,
+  "etnicitet": "hvid",
+  "type": "Pilot, der navigerer sikkert gennem luftrummet.",
+  "eng": ""
+ },
+ "s_m_y_prismuscl_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 30,
+  "etnicitet": "varierer",
+  "type": "Fange under transport, farlig og uforudsigelig.",
+  "eng": "Bolingbroke Yard"
+ },
+ "s_m_y_prisoner_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 35,
+  "etnicitet": "varierer",
+  "type": "Indsat i fængslet, afsoner sin tid med bitterhed.",
+  "eng": "Bolingbroke"
+ },
+ "s_m_y_ranger_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 34,
+  "etnicitet": "varierer",
+  "type": "Specialiseret politienhed, effektiv i felten.",
+  "eng": ""
+ },
+ "s_m_y_robber_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 26,
+  "etnicitet": "varierer",
+  "type": "Kriminel i flugt, desperat og risikovillig.",
+  "eng": ""
+ },
+ "s_m_y_sheriff_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 50,
+  "etnicitet": "hvid",
+  "type": "Lokal politimand fra provinsen, autoritær og erfaren.",
+  "eng": ""
+ },
+ "s_m_y_shop_mask": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 25,
+  "etnicitet": "varierer",
+  "type": "Maskeret røver, på vej til at begå et kup.",
+  "eng": ""
+ },
+ "s_m_y_strvend_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 25,
+  "etnicitet": "varierer",
+  "type": "En almindelig ung mand i hverdagen, uden særlige kendetegn.",
+  "eng": ""
+ },
+ "s_m_y_swat_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 30,
+  "etnicitet": "hvid",
+  "type": "Specialstyrke i politiet, professionel og ekstremt disciplineret.",
+  "eng": "NOOSE"
+ },
+ "s_m_y_uscg_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 35,
+  "etnicitet": "varierer",
+  "type": "Kystvagtsmedarbejder, serviceminded og klar til tjeneste.",
+  "eng": "Coastguard"
+ },
+ "s_m_y_valet_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 22,
+  "etnicitet": "varierer",
+  "type": "Ung parkeringsbetjent ved fine restauranter, altid hjælpsom.",
+  "eng": "Valet"
+ },
+ "s_m_y_waiter_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 24,
+  "etnicitet": "varierer",
+  "type": "Serviceret tjener i byens natteliv, venlig og effektiv.",
+  "eng": "Waiter"
+ },
+ "s_m_y_waretech_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 20,
+  "etnicitet": "varierer",
+  "type": "En lidt usikker og gennemsnitlig ung mand.",
+  "eng": ""
+ },
+ "s_m_y_westsec_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 28,
+  "etnicitet": "varierer",
+  "type": "Robust dørmand med en autoritær holdning.",
+  "eng": ""
+ },
+ "s_m_y_westsec_02": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 30,
+  "etnicitet": "varierer",
+  "type": "Stor og fysisk stærk dørmand, der holder orden.",
+  "eng": ""
+ },
+ "s_m_y_winclean_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 35,
+  "etnicitet": "varierer",
+  "type": "Professionel rengøringsassistent, flittig og diskret.",
+  "eng": ""
+ },
+ "s_m_y_xmech_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 26,
+  "etnicitet": "varierer",
+  "type": "Mekaniker med olie på hænderne og god service.",
+  "eng": "Mechanic"
+ },
+ "s_m_y_xmech_02": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 28,
+  "etnicitet": "varierer",
+  "type": "Erfaren autoværkstedsmekaniker, der kender alle biler.",
+  "eng": "LS Customs"
+ },
+ "s_m_y_xmech_02_mp": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 30,
+  "etnicitet": "varierer",
+  "type": "Privat sikkerhedsvagt med en professionel attitude.",
+  "eng": ""
+ },
+ "u_f_m_casinocash_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "midaldrende",
+  "alder": 40,
+  "etnicitet": "varierer",
+  "type": "Rig og velhavende kvinde fra de finere kredse.",
+  "eng": ""
+ },
+ "u_f_m_casinoshop_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "midaldrende",
+  "alder": 38,
+  "etnicitet": "varierer",
+  "type": "Elegant og velstående kvinde med sans for luksus.",
+  "eng": ""
+ },
+ "u_f_m_corpse_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "midaldrende",
+  "alder": 35,
+  "etnicitet": "varierer",
+  "type": "Trænet kvinde, der nu ligger livløs.",
+  "eng": "Corpse"
+ },
+ "u_f_m_debbie_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "midaldrende",
+  "alder": 42,
+  "etnicitet": "varierer",
+  "type": "Overklassekvinde med en selvsikker og rig livsstil.",
+  "eng": ""
+ },
+ "u_f_m_drowned_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "midaldrende",
+  "alder": 35,
+  "etnicitet": "varierer",
+  "type": "Trænet kvinde, der er druknet.",
+  "eng": ""
+ },
+ "u_f_m_miranda": {
+  "koen": "kvinde",
+  "aldersgruppe": "midaldrende",
+  "alder": 32,
+  "etnicitet": "varierer",
+  "type": "Fit og velplejet kvinde med en aktiv livsstil.",
+  "eng": ""
+ },
+ "u_f_m_miranda_02": {
+  "koen": "kvinde",
+  "aldersgruppe": "midaldrende",
+  "alder": 32,
+  "etnicitet": "varierer",
+  "type": "Sund og atletisk kvinde i god form.",
+  "eng": ""
+ },
+ "u_f_m_promourn_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "midaldrende",
+  "alder": 35,
+  "etnicitet": "varierer",
+  "type": "Trænet kvinde i sorg.",
+  "eng": ""
+ },
+ "u_f_o_carol": {
+  "koen": "kvinde",
+  "aldersgruppe": "ældre",
+  "alder": 65,
+  "etnicitet": "varierer",
+  "type": "Ældre, jævn kvinde fra middelklassen.",
+  "eng": ""
+ },
+ "u_f_o_eileen": {
+  "koen": "kvinde",
+  "aldersgruppe": "ældre",
+  "alder": 68,
+  "etnicitet": "varierer",
+  "type": "En moden og almindelig ældre dame.",
+  "eng": ""
+ },
+ "u_f_o_moviestar": {
+  "koen": "kvinde",
+  "aldersgruppe": "ældre",
+  "alder": 55,
+  "etnicitet": "varierer",
+  "type": "Kendt og veltrænet kvinde fra filmverdenen.",
+  "eng": "Pamela Drake"
+ },
+ "u_f_o_prolhost_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ældre",
+  "alder": 50,
+  "etnicitet": "varierer",
+  "type": "Moden og velplejet kvinde.",
+  "eng": ""
+ },
+ "u_f_y_beth": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 24,
+  "etnicitet": "varierer",
+  "type": "En helt almindelig ung kvinde uden særpræg.",
+  "eng": ""
+ },
+ "u_f_y_bikerchic": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 25,
+  "etnicitet": "varierer",
+  "type": "Livlig kvinde med hang til motorcykler og fritidskultur.",
+  "eng": ""
+ },
+ "u_f_y_comjane": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 24,
+  "etnicitet": "varierer",
+  "type": "Træningsglad ung kvinde, der går meget op i sit udseende.",
+  "eng": "Jane"
+ },
+ "u_f_y_corpse_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 23,
+  "etnicitet": "varierer",
+  "type": "Ung kvinde med en sporty og moderne livsstil.",
+  "eng": ""
+ },
+ "u_f_y_corpse_02": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 23,
+  "etnicitet": "varierer",
+  "type": "Aktiv ung kvinde, der ses i bybilledet.",
+  "eng": ""
+ },
+ "u_f_y_danceburl_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 26,
+  "etnicitet": "varierer",
+  "type": "Underholder med en selvsikker og udadvendt attitude.",
+  "eng": ""
+ },
+ "u_f_y_dancelthr_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 25,
+  "etnicitet": "varierer",
+  "type": "Danser der lever et festligt liv i nattelivet.",
+  "eng": ""
+ },
+ "u_f_y_dancerave_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 22,
+  "etnicitet": "varierer",
+  "type": "Festglad ung kvinde, der elsker rave-kulturen.",
+  "eng": ""
+ },
+ "u_f_y_hotposh_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 27,
+  "etnicitet": "varierer",
+  "type": "Rig og velplejet kvinde fra de finere kvarterer.",
+  "eng": ""
+ },
+ "u_f_y_jewelass_01": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 24,
+  "etnicitet": "varierer",
+  "type": "Modebevidst kvinde med forkærlighed for dyre smykker.",
+  "eng": ""
+ },
+ "u_f_y_lauren": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 25,
+  "etnicitet": "varierer",
+  "type": "Træningsorienteret ung kvinde med styr på tingene.",
+  "eng": ""
+ },
+ "u_f_y_mistress": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 28,
+  "etnicitet": "varierer",
+  "type": "Selvsikker og karismatisk kvinde med en mystisk udstråling.",
+  "eng": ""
+ },
+ "u_f_y_poppymich": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 23,
+  "etnicitet": "varierer",
+  "type": "Ung, trendy kvinde der følger alle modetrends.",
+  "eng": ""
+ },
+ "u_f_y_poppymich_02": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 23,
+  "etnicitet": "varierer",
+  "type": "Livlig og social ung kvinde.",
+  "eng": ""
+ },
+ "u_f_y_princess": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 21,
+  "etnicitet": "varierer",
+  "type": "Ung kvinde der opfører sig som en lille prinsesse.",
+  "eng": ""
+ },
+ "u_f_y_spyactress": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 26,
+  "etnicitet": "varierer",
+  "type": "Professionel model med en kølig og kontrolleret attitude.",
+  "eng": "Model"
+ },
+ "u_f_y_taylor": {
+  "koen": "kvinde",
+  "aldersgruppe": "ung",
+  "alder": 24,
+  "etnicitet": "varierer",
+  "type": "Sporty og moderne ung kvinde.",
+  "eng": ""
+ },
+ "u_m_m_aldinapoli": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 45,
+  "etnicitet": "varierer",
+  "type": "Veltrænet midaldrende mand med en autoritær fremtoning.",
+  "eng": ""
+ },
+ "u_m_m_bankman": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 48,
+  "etnicitet": "varierer",
+  "type": "Velhavende forretningsmand med fokus på karriere og sundhed.",
+  "eng": ""
+ },
+ "u_m_m_bikehire_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 42,
+  "etnicitet": "varierer",
+  "type": "Aktiv midaldrende mand, der nyder livet på to hjul.",
+  "eng": ""
+ },
+ "u_m_m_blane": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 40,
+  "etnicitet": "varierer",
+  "type": "Hjælpsom servicearbejder med en jordnær attitude.",
+  "eng": ""
+ },
+ "u_m_m_curtis": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 43,
+  "etnicitet": "varierer",
+  "type": "Venlig servicearbejder der kender alle i byen.",
+  "eng": ""
+ },
+ "u_m_m_doa_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 38,
+  "etnicitet": "varierer",
+  "type": "Moderne mand der bruger meget tid på sociale medier.",
+  "eng": ""
+ },
+ "u_m_m_edtoh": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 39,
+  "etnicitet": "varierer",
+  "type": "Digitalt orienteret mand med en moderne livsstil.",
+  "eng": ""
+ },
+ "u_m_m_fibarchitect": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 50,
+  "etnicitet": "varierer",
+  "type": "Veltrænet og seriøs mand med en professionel baggrund.",
+  "eng": ""
+ },
+ "u_m_m_filmdirector": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 45,
+  "etnicitet": "hvid",
+  "type": "Selvsikker filmproducent fra København K, der altid er på farten.",
+  "eng": ""
+ },
+ "u_m_m_glenstank_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 40,
+  "etnicitet": "hvid",
+  "type": "Veltrænet mand med hang til dyre biler og livsstil i Gentofte.",
+  "eng": ""
+ },
+ "u_m_m_griff_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 42,
+  "etnicitet": "hvid",
+  "type": "Fit mand fra overklassen, der går meget op i sit image.",
+  "eng": "Griff"
+ },
+ "u_m_m_jesus_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 38,
+  "etnicitet": "latino",
+  "type": "Trænet mand med en afslappet, men målrettet attitude.",
+  "eng": "Jesse"
+ },
+ "u_m_m_jewelsec_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 40,
+  "etnicitet": "hvid",
+  "type": "Veltrænet mand, der måske gemmer på nogle hemmeligheder.",
+  "eng": ""
+ },
+ "u_m_m_jewelthief": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 35,
+  "etnicitet": "hvid",
+  "type": "Atletisk mand med en mistænkelig interesse for dyre smykker.",
+  "eng": ""
+ },
+ "u_m_m_juggernaut_03": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 45,
+  "etnicitet": "hvid",
+  "type": "Stor og kraftig mand, der arbejder i servicefaget.",
+  "eng": ""
+ },
+ "u_m_m_markfost": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 40,
+  "etnicitet": "hvid",
+  "type": "Veltrænet forretningsmand med en stram disciplin.",
+  "eng": ""
+ },
+ "u_m_m_partytarget": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 35,
+  "etnicitet": "hvid",
+  "type": "Livsglad mand, der altid er klar på en fest i byen.",
+  "eng": ""
+ },
+ "u_m_m_prolsec_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 40,
+  "etnicitet": "hvid",
+  "type": "Seriøs og veltrænet sikkerhedsvagt, der holder øje med alt.",
+  "eng": ""
+ },
+ "u_m_m_promourn_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 38,
+  "etnicitet": "hvid",
+  "type": "Veltrænet mand, der altid ser skarp ud i offentligheden.",
+  "eng": ""
+ },
+ "u_m_m_rivalpap": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 40,
+  "etnicitet": "hvid",
+  "type": "Konkurrenceminded mand med en intens og atletisk fremtoning.",
+  "eng": ""
+ },
+ "u_m_m_spyactor": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 42,
+  "etnicitet": "hvid",
+  "type": "Mystisk og veltrænet mand, der virker som en professionel agent.",
+  "eng": "Spy"
+ },
+ "u_m_m_streetart_01": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 25,
+  "etnicitet": "hvid",
+  "type": "Ung mand fra de fattigere kvarterer, der kæmper for overlevelse.",
+  "eng": ""
+ },
+ "u_m_m_vince": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 40,
+  "etnicitet": "hvid",
+  "type": "Arbejdsmand med en praktisk og jordnær tilgang til livet.",
+  "eng": ""
+ },
+ "u_m_m_willyfist": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 45,
+  "etnicitet": "hvid",
+  "type": "Mand involveret i tvivlsomme opgaver med en hård attitude.",
+  "eng": ""
+ },
+ "u_m_m_yeti": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 40,
+  "etnicitet": "hvid",
+  "type": "Stor, serviceorienteret mand med en robust fysik.",
+  "eng": ""
+ },
+ "u_m_m_yulemonster": {
+  "koen": "mand",
+  "aldersgruppe": "midaldrende",
+  "alder": 45,
+  "etnicitet": "hvid",
+  "type": "En stor mand, der arbejder i servicebranchen.",
+  "eng": ""
+ },
+ "u_m_o_dean": {
+  "koen": "mand",
+  "aldersgruppe": "ældre",
+  "alder": 65,
+  "etnicitet": "hvid",
+  "type": "Ældre mand, der lever sit liv gennem sociale medier.",
+  "eng": ""
+ },
+ "u_m_o_filmnoir": {
+  "koen": "mand",
+  "aldersgruppe": "ældre",
+  "alder": 60,
+  "etnicitet": "hvid",
+  "type": "Klassisk veltrænet ældre herre med en dramatisk udstråling.",
+  "eng": ""
+ },
+ "u_m_o_finguru_01": {
+  "koen": "mand",
+  "aldersgruppe": "ældre",
+  "alder": 68,
+  "etnicitet": "hvid",
+  "type": "Ældre, veltrænet mand med stor autoritet og erfaring.",
+  "eng": "Bill Binder"
+ },
+ "u_m_o_taphillbilly": {
+  "koen": "mand",
+  "aldersgruppe": "ældre",
+  "alder": 65,
+  "etnicitet": "hvid",
+  "type": "Robust udkantsdansker fra Vestjylland med en stærk fysik.",
+  "eng": ""
+ },
+ "u_m_o_tramp_01": {
+  "koen": "mand",
+  "aldersgruppe": "ældre",
+  "alder": 60,
+  "etnicitet": "hvid",
+  "type": "Ældre mand med en barsk og vejrbidt fremtoning.",
+  "eng": ""
+ },
+ "u_m_y_abner": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 22,
+  "etnicitet": "hvid",
+  "type": "Ung, atletisk mand på vej gennem livet.",
+  "eng": ""
+ },
+ "u_m_y_antonb": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 24,
+  "etnicitet": "hvid",
+  "type": "Ung og fit mand med masser af energi.",
+  "eng": ""
+ },
+ "u_m_y_babyd": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 22,
+  "etnicitet": "varierer",
+  "type": "Selvtillidsfuld fitness-entusiast der altid er klar til en tur i centret.",
+  "eng": ""
+ },
+ "u_m_y_baygor": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 24,
+  "etnicitet": "varierer",
+  "type": "Træningsglad ung mand med fokus på udseende og livsstil.",
+  "eng": "Baygor"
+ },
+ "u_m_y_burgerdrug_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 23,
+  "etnicitet": "varierer",
+  "type": "Fit ung mand der lever for hurtige resultater og træning.",
+  "eng": ""
+ },
+ "u_m_y_caleb": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 25,
+  "etnicitet": "varierer",
+  "type": "Venlig servicearbejder der altid er klar til at hjælpe.",
+  "eng": ""
+ },
+ "u_m_y_chip": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 21,
+  "etnicitet": "varierer",
+  "type": "Ung og energisk fitness-type der elsker opmærksomhed.",
+  "eng": ""
+ },
+ "u_m_y_corpse_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 28,
+  "etnicitet": "hvid",
+  "type": "Hårdtarbejdende bygningsarbejder med beskidt tøj og praktisk attitude.",
+  "eng": ""
+ },
+ "u_m_y_croupthief_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 24,
+  "etnicitet": "varierer",
+  "type": "Træningsorienteret ung mand med en aktiv livsstil.",
+  "eng": ""
+ },
+ "u_m_y_cyclist_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 26,
+  "etnicitet": "varierer",
+  "type": "Aktiv motionist der altid er på farten på sin cykel.",
+  "eng": ""
+ },
+ "u_m_y_danceburl_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 23,
+  "etnicitet": "varierer",
+  "type": "Underholdningssøgende ung mand der elsker fest og streaming.",
+  "eng": ""
+ },
+ "u_m_y_dancelthr_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 22,
+  "etnicitet": "varierer",
+  "type": "Livsglad entertainer der lever for spotlightet.",
+  "eng": ""
+ },
+ "u_m_y_dancerave_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 24,
+  "etnicitet": "varierer",
+  "type": "Festabe der lever for rave-kulturen og natten.",
+  "eng": ""
+ },
+ "u_m_y_fibmugger_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 25,
+  "etnicitet": "varierer",
+  "type": "Atletisk ung mand med en lidt for selvsikker attitude.",
+  "eng": ""
+ },
+ "u_m_y_gabriel": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 27,
+  "etnicitet": "varierer",
+  "type": "Hjælpsom servicearbejder der kender byen.",
+  "eng": ""
+ },
+ "u_m_y_guido_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 24,
+  "etnicitet": "varierer",
+  "type": "Selvoptaget fitness-type der går meget op i sin stil.",
+  "eng": ""
+ },
+ "u_m_y_gunvend_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 25,
+  "etnicitet": "varierer",
+  "type": "Træningsglad ung mand med en aktiv livsstil.",
+  "eng": ""
+ },
+ "u_m_y_hippie_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 26,
+  "etnicitet": "hvid",
+  "type": "Afslappet og spirituel type der lever i nuet.",
+  "eng": "Andy Moon"
+ },
+ "u_m_y_imporage": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 25,
+  "etnicitet": "varierer",
+  "type": "Intens fitness-entusiast med en meget direkte attitude.",
+  "eng": "Impotent Rage"
+ },
+ "u_m_y_juggernaut_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 29,
+  "etnicitet": "varierer",
+  "type": "Stor og imponerende mand der søger opmærksomhed online.",
+  "eng": ""
+ },
+ "u_m_y_juggernaut_02": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 30,
+  "etnicitet": "varierer",
+  "type": "Solid servicearbejder med en rolig fremtoning.",
+  "eng": ""
+ },
+ "u_m_y_justin": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 22,
+  "etnicitet": "varierer",
+  "type": "Ung og fit mand der elsker sport.",
+  "eng": ""
+ },
+ "u_m_y_mani": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 35,
+  "etnicitet": "varierer",
+  "type": "Hjemløs mand der kæmper for at overleve på gaden.",
+  "eng": "Mani"
+ },
+ "u_m_y_militarybum": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 40,
+  "etnicitet": "hvid",
+  "type": "Tidligere soldat der nu lever et liv på kanten.",
+  "eng": "Clinton"
+ },
+ "u_m_y_paparazzi": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 27,
+  "etnicitet": "varierer",
+  "type": "Besat fotograf der altid leder efter den næste historie.",
+  "eng": ""
+ },
+ "u_m_y_party_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 23,
+  "etnicitet": "varierer",
+  "type": "Social og festlig ung mand der elsker byens natteliv.",
+  "eng": ""
+ },
+ "u_m_y_pogo_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 25,
+  "etnicitet": "varierer",
+  "type": "Excentrisk og mærkelig type der skiller sig ud.",
+  "eng": "Pogo The Space Monkey"
+ },
+ "u_m_y_prisoner_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 25,
+  "etnicitet": "varierer",
+  "type": "En ung mand i fitnessform, der lige er blevet løsladt fra fængslet.",
+  "eng": ""
+ },
+ "u_m_y_proldriver_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 22,
+  "etnicitet": "varierer",
+  "type": "En helt almindelig ung fyr, der bare passer sig selv og kører rundt.",
+  "eng": ""
+ },
+ "u_m_y_rsranger_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 28,
+  "etnicitet": "hvid",
+  "type": "En selvhøjtidelig type, der går meget op i autoritet og orden.",
+  "eng": "Republican Space Ranger"
+ },
+ "u_m_y_sbike": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 24,
+  "etnicitet": "varierer",
+  "type": "En veltrænet ung mand, der elsker fart og motorcykler.",
+  "eng": ""
+ },
+ "u_m_y_smugmech_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 30,
+  "etnicitet": "varierer",
+  "type": "En hårdtarbejdende mekaniker eller bygningsarbejder med beskidt tøj.",
+  "eng": ""
+ },
+ "u_m_y_staggrm_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 26,
+  "etnicitet": "varierer",
+  "type": "En veltrænet ung mand med en aktiv livsstil.",
+  "eng": ""
+ },
+ "u_m_y_tattoo_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 27,
+  "etnicitet": "hvid",
+  "type": "En tatoveret og veltrænet mand med en rå attitude.",
+  "eng": ""
+ },
+ "u_m_y_ushi": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 25,
+  "etnicitet": "varierer",
+  "type": "En disciplineret ung mand med en seriøs fremtoning.",
+  "eng": ""
+ },
+ "u_m_y_zombie_01": {
+  "koen": "mand",
+  "aldersgruppe": "ung",
+  "alder": 30,
+  "etnicitet": "varierer",
+  "type": "En bleg og udmattet person, der ser ekstremt ubehagelig ud.",
+  "eng": "Zombie"
+ }
+}

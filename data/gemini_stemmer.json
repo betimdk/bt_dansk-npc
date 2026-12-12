@@ -1,0 +1,219 @@
+{
+ "Puck": {
+  "koen": "mand",
+  "alder": [
+   "ung"
+  ],
+  "klang": "opløftet"
+ },
+ "Fenrir": {
+  "koen": "mand",
+  "alder": [
+   "ung"
+  ],
+  "klang": "livlig"
+ },
+ "Achird": {
+  "koen": "mand",
+  "alder": [
+   "ung",
+   "midaldrende"
+  ],
+  "klang": "venlig"
+ },
+ "Zubenelgenubi": {
+  "koen": "mand",
+  "alder": [
+   "ung"
+  ],
+  "klang": "afslappet"
+ },
+ "Sadachbia": {
+  "koen": "mand",
+  "alder": [
+   "ung"
+  ],
+  "klang": "livlig"
+ },
+ "Enceladus": {
+  "koen": "mand",
+  "alder": [
+   "ung",
+   "midaldrende"
+  ],
+  "klang": "hæs"
+ },
+ "Charon": {
+  "koen": "mand",
+  "alder": [
+   "midaldrende"
+  ],
+  "klang": "dyb og rolig"
+ },
+ "Orus": {
+  "koen": "mand",
+  "alder": [
+   "midaldrende"
+  ],
+  "klang": "fast"
+ },
+ "Iapetus": {
+  "koen": "mand",
+  "alder": [
+   "midaldrende"
+  ],
+  "klang": "klar"
+ },
+ "Umbriel": {
+  "koen": "mand",
+  "alder": [
+   "midaldrende"
+  ],
+  "klang": "afslappet"
+ },
+ "Algieba": {
+  "koen": "mand",
+  "alder": [
+   "midaldrende"
+  ],
+  "klang": "blød"
+ },
+ "Alnilam": {
+  "koen": "mand",
+  "alder": [
+   "midaldrende"
+  ],
+  "klang": "fast"
+ },
+ "Schedar": {
+  "koen": "mand",
+  "alder": [
+   "midaldrende",
+   "ældre"
+  ],
+  "klang": "rolig"
+ },
+ "Rasalgethi": {
+  "koen": "mand",
+  "alder": [
+   "midaldrende",
+   "ældre"
+  ],
+  "klang": "saglig"
+ },
+ "Algenib": {
+  "koen": "mand",
+  "alder": [
+   "ældre"
+  ],
+  "klang": "rusten"
+ },
+ "Sadaltager": {
+  "koen": "mand",
+  "alder": [
+   "ældre"
+  ],
+  "klang": "vidende"
+ },
+ "Leda": {
+  "koen": "kvinde",
+  "alder": [
+   "ung"
+  ],
+  "klang": "ungdommelig"
+ },
+ "Zephyr": {
+  "koen": "kvinde",
+  "alder": [
+   "ung"
+  ],
+  "klang": "lys"
+ },
+ "Autonoe": {
+  "koen": "kvinde",
+  "alder": [
+   "ung"
+  ],
+  "klang": "lys"
+ },
+ "Laomedeia": {
+  "koen": "kvinde",
+  "alder": [
+   "ung"
+  ],
+  "klang": "opløftet"
+ },
+ "Aoede": {
+  "koen": "kvinde",
+  "alder": [
+   "ung",
+   "midaldrende"
+  ],
+  "klang": "let"
+ },
+ "Pulcherrima": {
+  "koen": "kvinde",
+  "alder": [
+   "ung",
+   "midaldrende"
+  ],
+  "klang": "direkte"
+ },
+ "Kore": {
+  "koen": "kvinde",
+  "alder": [
+   "midaldrende"
+  ],
+  "klang": "fast"
+ },
+ "Despina": {
+  "koen": "kvinde",
+  "alder": [
+   "midaldrende"
+  ],
+  "klang": "blød"
+ },
+ "Erinome": {
+  "koen": "kvinde",
+  "alder": [
+   "midaldrende"
+  ],
+  "klang": "klar"
+ },
+ "Callirrhoe": {
+  "koen": "kvinde",
+  "alder": [
+   "midaldrende"
+  ],
+  "klang": "afslappet"
+ },
+ "Achernar": {
+  "koen": "kvinde",
+  "alder": [
+   "midaldrende",
+   "ældre"
+  ],
+  "klang": "blød"
+ },
+ "Gacrux": {
+  "koen": "kvinde",
+  "alder": [
+   "ældre"
+  ],
+  "klang": "moden"
+ },
+ "Sulafat": {
+  "koen": "kvinde",
+  "alder": [
+   "ældre"
+  ],
+  "klang": "varm"
+ },
+ "Vindemiatrix": {
+  "koen": "kvinde",
+  "alder": [
+   "ældre"
+  ],
+  "klang": "mild"
+ }
+}
